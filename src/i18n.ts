@@ -1,7 +1,7 @@
 import i18n from "i18next";
 import { initReactI18next } from "react-i18next";
-import translationEN from '../public/locate/en/translation.json';
-import translationES from '../public/locate/es/translation.json';
+import translationEN from '../public/locate/en/translation_en.json';
+import translationES from '../public/locate/es/translation_es.json';
 
 // the translations
 const resources = {
@@ -17,7 +17,7 @@ i18n
   .use(initReactI18next) // passes i18n down to react-i18next
   .init({
     resources,
-    lng: "es",
+    lng: "en",
 
     keySeparator: false, // we do not use keys in form messages.welcome
 
