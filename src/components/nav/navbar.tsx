@@ -8,10 +8,15 @@ import { Link } from 'react-router-dom';
 import { useTranslation } from 'react-i18next';
 import './navbar.css';
 
-function NavScroll() {
+type NavbarProps = {
+  theme: 'light' | 'dark';
+  onToggleTheme: () => void;
+};
+
+function NavScroll({ theme, onToggleTheme }: NavbarProps) {
     const {t} = useTranslation();
   return (
-      <Navbar expand="lg">
+      <Navbar expand="lg" className="app-navbar">
         <Container fluid>
           <Navbar.Brand as={Link} to="/">{t("Global.NameDeveloper")}</Navbar.Brand>
           <Navbar.Toggle aria-controls="navbarScroll" />
@@ -46,6 +51,14 @@ function NavScroll() {
               />
               <Button variant="outline-success">Search</Button>
             </Form>
+            <Button
+              variant="outline-secondary"
+              className="ms-2"
+              onClick={onToggleTheme}
+              aria-label="Toggle theme"
+            >
+              {theme === 'dark' ? 'Light' : 'Dark'}
+            </Button>
           </Navbar.Collapse>
         </Container>
       </Navbar>

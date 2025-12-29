@@ -1,0 +1,14 @@
+.app-navbar {
+  background: var(--app-surface);
+  border-bottom: 1px solid var(--app-border);
+}
+
+.app-navbar .navbar-brand,
+.app-navbar .nav-link,
+.app-navbar .navbar-toggler {
+  color: var(--app-text);
+}
+
+.app-navbar .nav-link:hover {
+  color: var(--app-accent);
+}

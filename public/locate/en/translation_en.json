@@ -5,5 +5,7 @@
   "Title.Repository": "Software Developer Portfolio",
   "Nav.Home": "Home",
   "Nav.Projects": "Projects",
-  "Home.Hello": "Hello i'm"
+  "Hero.Hello": "Hello i'm",
+  "Hero.Description": "Full Stack Software Developer",
+  "Hero.Profile": "I am a backend programmer with experience in developing enterprise applications, specializing in technologies such as Java, Spring Boot, JPA, Hibernate, Maven, and Gradle, as well as managing relational databases like PostgreSQL, Oracle, and MySQL. I have been involved in designing and maintaining web applications from scratch, integrations through Web Services, and projects in the banking sector, providing robust, scalable, and quality-oriented solutions. I also have experience in C#, Visual Basic, JavaScript, and Python, as well as version control with GitHub and GitLab. I am characterized by an analytical approach, commitment to good development practices, and a constant motivation for learning and continuous improvement in enterprise technology environments."
 }
