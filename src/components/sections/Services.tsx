@@ -1,7 +1,10 @@
+import { useTranslation } from 'react-i18next'
+
 function Services() {
+  const { t } = useTranslation()
   return (
     <>
-      <div>Services</div>
+      <div>{t('Nav.Services')}</div>
     </>
   )
 }

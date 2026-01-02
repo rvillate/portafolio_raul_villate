@@ -31,14 +31,14 @@ function Hero() {
         </p>
 
         <button className="inline-flex items-center px-4 py-2 rounded-md bg-indigo-500 text-white shadow-xl/20 shadow-indigo-500/50">
-          Subscribe
+          {t('Hero.CTA.Primary')}
         </button>
 
       </div>
       <div className="contenedor">
         <img
           src={photoProfile}
-          alt="imagen"
+          alt={t('Hero.ImageAlt')}
           className="imagen"
         />
     </div>
