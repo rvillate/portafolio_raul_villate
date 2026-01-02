@@ -31,7 +31,7 @@ export default function Hero() {
           <div className="flex flex-wrap gap-4">
             <a
               href="#contact"
-              className="rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
+              className="rounded-full bg-slate-900 px-6 py-3 text-sm font-semibold !text-white transition hover:bg-slate-800"
             >
               {t('Hero.cta.primary')}
             </a>

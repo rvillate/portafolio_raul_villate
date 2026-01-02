@@ -43,7 +43,7 @@ export default function Pricing() {
               </ul>
               <a
                 href="#contact"
-                className="mt-8 rounded-full bg-slate-900 px-4 py-2 text-center text-sm font-semibold text-white transition hover:bg-slate-800"
+                className="mt-8 rounded-full bg-slate-900 px-4 py-2 text-center text-sm font-semibold !text-white transition hover:bg-slate-800"
               >
                 {t('Pricing.button')}
               </a>
