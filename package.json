@@ -17,6 +17,7 @@
     "@types/react": "^18.2.42",
     "bootstrap": "^5.3.8",
     "i18next": "^25.7.3",
+    "prismjs": "^1.30.0",
     "react": "^18.2.0",
     "react-animated-cursor": "^2.11.2",
     "react-dom": "^18.2.0",

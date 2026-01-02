@@ -10,6 +10,7 @@ import Pricing from './sections/Pricing'
 import FAQ from './sections/FAQ'
 import Contact from './sections/Contact'
 import Footer from './sections/Footer'
+import CodePreview from './sections/CodePreview'
 
 function App() {
   return (
@@ -25,6 +26,22 @@ function App() {
         <Pricing />
         <FAQ />
         <Contact />
+        <CodePreview
+          language="TypeScript"
+          code={`type User = {
+  id: string
+  name: string
+  email: string
+}
+
+const getUser = async (id: string): Promise<User> => {
+  const response = await fetch(\`/api/users/\${id}\`)
+  if (!response.ok) {
+    throw new Error('Failed to load user')
+  }
+  return response.json() as Promise<User>
+}`}
+        />
       </main>
       <Footer />
     </>
