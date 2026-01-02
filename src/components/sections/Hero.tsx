@@ -1,6 +1,6 @@
 import { useTranslation } from 'react-i18next';
+import photoProfile from '../../assets/images/photo_profile.png';
 import './Hero.css';
-import { Button } from 'react-bootstrap';
 
 function Hero() {
   const { t } = useTranslation();
@@ -22,14 +22,18 @@ function Hero() {
           {t("Hero.Profile")}
         </p>
 
-        <Button className="inline-flex items-center px-4 py-2 rounded-md bg-indigo-500 text-white shadow-xl/20 shadow-indigo-500/50" variant='outline-secondary'>
+        <button className="inline-flex items-center px-4 py-2 rounded-md bg-indigo-500 text-white shadow-xl/20 shadow-indigo-500/50">
           Subscribe
-        </Button>
+        </button>
 
       </div>
-      <div>
-        <img src="https://img.freepik.com/foto-gratis/retrato-hombre-blanco-aislado_53876-40306.jpg?semt=ais_hybrid&w=740&q=80" alt="" />
-      </div>
+      <div className="contenedor">
+        <img
+          src={photoProfile}
+          alt="imagen"
+          className="imagen"
+        />
+    </div>
 
     </div>
   );
