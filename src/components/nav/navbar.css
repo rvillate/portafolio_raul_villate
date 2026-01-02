@@ -12,3 +12,31 @@
 .app-navbar .nav-link:hover {
   color: var(--app-accent);
 }
+
+.navbar-desktop,
+.navbar-theme-toggle {
+  display: none !important;
+}
+
+.navbar-mobile-toggle {
+  display: inline-flex !important;
+}
+
+.navbar-mobile-panel {
+  display: block !important;
+}
+
+@media (min-width: 1024px) {
+  .navbar-desktop {
+    display: block !important;
+  }
+
+  .navbar-theme-toggle {
+    display: inline-flex !important;
+  }
+
+  .navbar-mobile-toggle,
+  .navbar-mobile-panel {
+    display: none !important;
+  }
+}

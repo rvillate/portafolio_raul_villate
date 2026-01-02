@@ -1,18 +1,31 @@
 import React from "react";
 import { Link, useLocation } from "react-router-dom";
-import { Collapse, IconButton, Navbar } from "@material-tailwind/react";
-import { Bars3Icon, XMarkIcon } from "@heroicons/react/24/outline";
+import { IconButton, Navbar } from "@material-tailwind/react";
+import {
+  Bars3Icon,
+  CodeBracketIcon,
+  FolderIcon,
+  HomeIcon,
+  XMarkIcon,
+} from "@heroicons/react/24/outline";
+import "./navbar.css";
 
 type NavbarProps = {
   theme: "light" | "dark";
   onToggleTheme: () => void;
 };
 
-function NavList({ onNavigate }: { onNavigate?: () => void }) {
+function NavList({
+  onNavigate,
+  showIcons = false,
+}: {
+  onNavigate?: () => void;
+  showIcons?: boolean;
+}) {
   const { pathname } = useLocation();
 
   const linkBase =
-    "inline-flex items-center rounded-md px-3 py-1.5 text-sm font-medium no-underline transition " +
+    "inline-flex items-center gap-2 rounded-md px-3 py-1.5 text-sm font-medium no-underline transition " +
     "focus:outline-none focus-visible:ring-2 focus-visible:ring-[color:var(--app-accent)]";
   const linkHover =
     "hover:bg-[color:var(--app-border)] hover:text-[color:var(--app-accent)]";
@@ -29,16 +42,18 @@ function NavList({ onNavigate }: { onNavigate?: () => void }) {
           onClick={onNavigate}
           className={`${linkBase} ${linkHover} ${isActive("/") ? linkActive : linkIdle}`}
         >
+          {showIcons && <HomeIcon className="h-4 w-4" aria-hidden="true" />}
           Home
         </Link>
       </li>
 
       <li>
         <Link
-          to="/projects"
+          to="/#projects-section"
           onClick={onNavigate}
           className={`${linkBase} ${linkHover} ${isActive("/projects") ? linkActive : linkIdle}`}
         >
+          {showIcons && <FolderIcon className="h-4 w-4" aria-hidden="true" />}
           Projects
         </Link>
       </li>
@@ -64,21 +79,22 @@ export default function NavScroll({ theme, onToggleTheme }: NavbarProps) {
         {/* Brand */}
         <Link
           to="/"
-          className="mr-4 rounded-md py-1.5 text-lg font-semibold text-[color:var(--app-accent)] no-underline transition hover:text-[color:var(--app-text)]"
+          className="mr-4 inline-flex items-center gap-2 rounded-md py-1.5 text-lg font-semibold text-[color:var(--app-accent)] no-underline transition hover:text-[color:var(--app-text)]"
         >
+          <CodeBracketIcon className="h-6 w-6" aria-hidden="true" />
           Home
         </Link>
 
         {/* Desktop nav */}
-        <div className="hidden lg:block">
-          <NavList />
+        <div className="navbar-desktop">
+          <NavList showIcons />
         </div>
 
         {/* Desktop theme toggle */}
         <button
           type="button"
           onClick={onToggleTheme}
-          className="ml-auto hidden rounded-md border border-[color:var(--app-border)] px-3 py-1.5 text-sm font-medium text-[color:var(--app-text)] transition hover:border-[color:var(--app-accent)] hover:bg-[color:var(--app-border)] hover:text-[color:var(--app-accent)] lg:inline-flex"
+          className="navbar-theme-toggle ml-auto rounded-md border border-[color:var(--app-border)] px-3 py-1.5 text-sm font-medium text-[color:var(--app-text)] transition hover:border-[color:var(--app-accent)] hover:bg-[color:var(--app-border)] hover:text-[color:var(--app-accent)]"
           aria-label="Toggle theme"
         >
           {theme === "dark" ? "Light" : "Dark"}
@@ -87,7 +103,7 @@ export default function NavScroll({ theme, onToggleTheme }: NavbarProps) {
         {/* Mobile menu button */}
         <IconButton
           variant="text"
-          className="ml-auto h-9 w-9 text-[color:var(--app-text)] hover:bg-[color:var(--app-border)] focus:bg-[color:var(--app-border)] active:bg-[color:var(--app-border)] lg:hidden"
+          className="navbar-mobile-toggle ml-auto h-9 w-9 text-[color:var(--app-text)] hover:bg-[color:var(--app-border)] focus:bg-[color:var(--app-border)] active:bg-[color:var(--app-border)]"
           ripple={false}
           onClick={() => setOpenNav((v) => !v)}
         >
@@ -99,24 +115,12 @@ export default function NavScroll({ theme, onToggleTheme }: NavbarProps) {
         </IconButton>
       </div>
 
-      {/* Mobile collapse */}
-      <Collapse open={openNav}>
-        <div className="mt-2 rounded-xl border border-[color:var(--app-border)] bg-[color:var(--app-surface)] p-2 lg:hidden">
+      {/* Mobile panel */}
+      {openNav && (
+        <div className="navbar-mobile-panel mt-2 rounded-xl border border-[color:var(--app-border)] bg-[color:var(--app-surface)] p-2">
           <NavList onNavigate={() => setOpenNav(false)} />
-
-          <button
-            type="button"
-            onClick={() => {
-              onToggleTheme();
-              setOpenNav(false);
-            }}
-            className="mt-2 w-full rounded-md border border-[color:var(--app-border)] px-3 py-2 text-sm font-medium text-[color:var(--app-text)] transition hover:border-[color:var(--app-accent)] hover:bg-[color:var(--app-border)] hover:text-[color:var(--app-accent)]"
-            aria-label="Toggle theme"
-          >
-            {theme === "dark" ? "Light" : "Dark"}
-          </button>
         </div>
-      </Collapse>
+      )}
     </Navbar>
   );
 }

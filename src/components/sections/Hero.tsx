@@ -1,5 +1,5 @@
 import { useTranslation } from 'react-i18next';
-import photoProfile from '../../assets/images/photo_profile.png';
+import photoProfile from '../../assets/images/photo_profile_wte.png';
 import './Hero.css';
 
 function Hero() {
@@ -17,6 +17,14 @@ function Hero() {
         <span className='text-indigo-500 font-semibold text-2xl'>
           {t("Hero.Description")}
         </span>
+
+        <p className='text-gray-400 text-left hero-profile'>
+          {t("Hero.Profile")}
+        </p>
+
+        <p className='text-gray-400 text-left hero-profile'>
+          {t("Hero.Profile")}
+        </p>
 
         <p className='text-gray-400 text-left hero-profile'>
           {t("Hero.Profile")}
