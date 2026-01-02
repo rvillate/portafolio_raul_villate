@@ -2,6 +2,7 @@ import { useEffect, useMemo } from 'react'
 import Prism from 'prismjs'
 import 'prismjs/components/prism-typescript'
 import 'prismjs/components/prism-javascript'
+import 'prismjs/components/prism-csharp'
 import 'prismjs/themes/prism-tomorrow.css'
 
 type CodePreviewProps = {
@@ -16,6 +17,8 @@ const languageMap: Record<string, string> = {
   js: 'javascript',
   jsx: 'jsx',
   javascript: 'javascript',
+  csharp: 'csharp',
+  'c#': 'csharp',
 }
 
 export default function CodePreview({ language, code }: CodePreviewProps) {

@@ -42,6 +42,19 @@ const getUser = async (id: string): Promise<User> => {
   return response.json() as Promise<User>
 }`}
         />
+        <CodePreview
+          language="C#"
+          code={`public record User(string Id, string Name, string Email);
+
+public static async Task<User> GetUserAsync(string id, HttpClient httpClient)
+{
+    var response = await httpClient.GetAsync($"/api/users/{id}");
+    response.EnsureSuccessStatusCode();
+
+    var json = await response.Content.ReadAsStringAsync();
+    return System.Text.Json.JsonSerializer.Deserialize<User>(json)!;
+}`}
+        />
       </main>
       <Footer />
     </>
