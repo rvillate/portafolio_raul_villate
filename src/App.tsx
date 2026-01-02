@@ -1,18 +1,32 @@
-import { Routes, Route } from 'react-router-dom'
 import './App.css'
-import NavScroll from './components/nav/navbar'
-import Home from './pages/home/home'
+import Navbar from './components/Navbar'
+import Hero from './sections/Hero'
+import Services from './sections/Services'
+import Projects from './sections/Projects'
+import Process from './sections/Process'
+import Stack from './sections/Stack'
+import Testimonials from './sections/Testimonials'
+import Pricing from './sections/Pricing'
+import FAQ from './sections/FAQ'
+import Contact from './sections/Contact'
+import Footer from './sections/Footer'
 
 function App() {
   return (
     <>
-      <NavScroll />
-      <div className='ml-20 mr-20 mt-10'>
-        <Routes>
-          <Route path="/" element={<Home />} />
-        </Routes>
-      </div>
-      
+      <Navbar />
+      <main>
+        <Hero />
+        <Services />
+        <Projects />
+        <Process />
+        <Stack />
+        <Testimonials />
+        <Pricing />
+        <FAQ />
+        <Contact />
+      </main>
+      <Footer />
     </>
   )
 }
