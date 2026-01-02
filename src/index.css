@@ -1,19 +1,10 @@
 :root {
   color-scheme: light;
-  --app-bg: #f6f3ee;
+  --app-bg: #ffffff;
   --app-text: #1c1b1a;
   --app-surface: #ffffff;
   --app-border: #e2e0da;
   --app-accent: #0f766e;
-}
-
-[data-theme='dark'] {
-  color-scheme: dark;
-  --app-bg: #0f1115;
-  --app-text: #f1f5f9;
-  --app-surface: #151922;
-  --app-border: #2b3342;
-  --app-accent: #22d3ee;
 }
 
 html, body, #root{
