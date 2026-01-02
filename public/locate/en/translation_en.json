@@ -1,197 +1,304 @@
 {
-  "Global.NameDeveloper": "Raul Villate",
-  "Global.FirstNameDeveloper": "Raul",
-  "Global.LastNameDeveloper": "Villate",
-  "Title.Repository": "Software Developer Portfolio",
-  "Nav.Home": "Home",
-  "Nav.Services": "Services",
-  "Nav.Projects": "Projects",
-  "Nav.Process": "Process",
-  "Nav.Stack": "Stack",
-  "Nav.Testimonials": "Testimonials",
-  "Nav.Pricing": "Pricing",
-  "Nav.FAQ": "FAQ",
-  "Nav.Contact": "Contact",
-  "Nav.Footer": "Footer",
-  "Nav.Brand": "Custom software",
-  "Nav.Aria": "Main navigation",
-  "Nav.OpenMenu": "Open menu",
-  "Nav.CloseMenu": "Close menu",
-  "Nav.Notifications": "View notifications",
-  "Nav.UserMenu": "Open user menu",
-  "Nav.Profile": "Your profile",
-  "Nav.Settings": "Settings",
-  "Nav.SignOut": "Sign out",
-  "Nav.LogoAlt": "Company logo",
-  "Hero.Hello": "Hello i'm",
-  "Hero.Description": "Full Stack Software Developer",
-  "Hero.Profile": "I am a backend programmer with experience in developing enterprise applications, specializing in technologies such as Java, Spring Boot, JPA, Hibernate, Maven, and Gradle, as well as managing relational databases like PostgreSQL, Oracle, and MySQL. I have been involved in designing and maintaining web applications from scratch, integrations through Web Services, and projects in the banking sector, providing robust, scalable, and quality-oriented solutions. I also have experience in C#, Visual Basic, JavaScript, and Python, as well as version control with GitHub and GitLab. I am characterized by an analytical approach, commitment to good development practices, and a constant motivation for learning and continuous improvement in enterprise technology environments.",
-  "Hero.Eyebrow": "Custom software developer",
-  "Hero.Title": "I build digital products that turn ideas into revenue.",
-  "Hero.Subtitle": "I design, develop, and guide teams to launch fast, secure, and scalable solutions.",
-  "Hero.CTA.Primary": "Request a quote",
-  "Hero.CTA.Secondary": "View projects",
-  "Hero.Bullet1": "Custom software focused on business outcomes and users.",
-  "Hero.Bullet2": "Biweekly sprints with clear, measurable progress.",
-  "Hero.Bullet3": "Scalable architecture ready to grow with your company.",
-  "Hero.HighlightLabel": "Specialty",
-  "Hero.HighlightTitle": "MVPs and SaaS products",
-  "Hero.HighlightTimeLabel": "Delivery time",
-  "Hero.HighlightTimeValue": "4-10 weeks depending on scope",
-  "Hero.HighlightQuote": "I focus on understanding your business before writing code. The goal is a product that works and sells.",
-  "Hero.HighlightName": "Raul Villate",
-  "Hero.ImageAlt": "Profile photo",
-  "Services.Eyebrow": "Services",
-  "Services.Title": "Complete solutions to build and scale software.",
-  "Services.Subtitle": "From strategy to launch and continuous evolution.",
-  "Services.Card1.Title": "Discovery and strategy",
-  "Services.Card1.Description": "Workshops to define goals, scope, risks, and roadmap.",
-  "Services.Card2.Title": "MVP and prototyping",
-  "Services.Card2.Description": "Rapid design and build to validate market fit.",
-  "Services.Card3.Title": "Full stack development",
-  "Services.Card3.Description": "Frontend, backend, and resilient APIs.",
-  "Services.Card4.Title": "Integrations and automation",
-  "Services.Card4.Description": "Connect CRMs, payments, analytics, and workflows.",
-  "Services.Card5.Title": "Audits and optimization",
-  "Services.Card5.Description": "Improve architecture, security, and UX.",
-  "Services.Card6.Title": "Continuous support",
-  "Services.Card6.Description": "Maintenance with ongoing improvements and metrics.",
-  "Projects.Eyebrow": "Projects",
-  "Projects.Title": "Measurable results for real products.",
-  "Projects.Subtitle": "Each project starts with a business problem and ends with impact.",
-  "Projects.Label.Problem": "Problem:",
-  "Projects.Label.Solution": "Solution:",
-  "Projects.Label.Impact": "Impact:",
-  "Projects.Button.Demo": "Demo",
-  "Projects.Button.CaseStudy": "Case Study",
-  "Projects.Button.GitHub": "GitHub",
-  "Projects.Card1.Name": "B2B logistics platform",
-  "Projects.Card1.Problem": "Manual quotes and 48h response times.",
-  "Projects.Card1.Solution": "Automated workflow with client portal and pricing engine.",
-  "Projects.Card1.Impact": "Cut response to 4h and increased conversions by 32%.",
-  "Projects.Card1.Stack1": "React",
-  "Projects.Card1.Stack2": "Node",
-  "Projects.Card1.Stack3": "PostgreSQL",
-  "Projects.Card2.Name": "Academic management SaaS",
-  "Projects.Card2.Problem": "Spreadsheet processes and low traceability.",
-  "Projects.Card2.Solution": "Dashboard with roles, reports, and payment automation.",
-  "Projects.Card2.Impact": "Saved 120 hours/month and reduced errors by 60%.",
-  "Projects.Card2.Stack1": "Next.js",
-  "Projects.Card2.Stack2": "NestJS",
-  "Projects.Card2.Stack3": "Stripe",
-  "Projects.Card3.Name": "Technical services marketplace",
-  "Projects.Card3.Problem": "Low visibility and vendor coordination issues.",
-  "Projects.Card3.Solution": "Web app with matching and real-time tracking.",
-  "Projects.Card3.Impact": "Average ticket increased by 24%.",
-  "Projects.Card3.Stack1": "React",
-  "Projects.Card3.Stack2": "Firebase",
-  "Projects.Card3.Stack3": "Tailwind",
-  "Process.Eyebrow": "Process",
-  "Process.Title": "A clear path forward.",
-  "Process.Subtitle": "Transparent steps so you always know what is being built.",
-  "Process.Step1.Title": "Diagnosis",
-  "Process.Step1.Description": "Interviews and analysis of business, users, and competition.",
-  "Process.Step2.Title": "Scope definition",
-  "Process.Step2.Description": "Prioritize features and align on a delivery roadmap.",
-  "Process.Step3.Title": "Prototype",
-  "Process.Step3.Description": "Wireframes and UX validation before building.",
-  "Process.Step4.Title": "Development",
-  "Process.Step4.Description": "Iterative build with biweekly demos.",
-  "Process.Step5.Title": "Quality",
-  "Process.Step5.Description": "Testing, performance, and security before launch.",
-  "Process.Step6.Title": "Evolution",
-  "Process.Step6.Description": "Monitoring, continuous improvements, and new features.",
-  "Stack.Eyebrow": "Stack",
-  "Stack.Title": "Modern, proven technology.",
-  "Stack.Subtitle": "Tools chosen for your business goals, not just trends.",
-  "Stack.Category1": "Frontend",
-  "Stack.Category1.Item1": "React",
-  "Stack.Category1.Item2": "TypeScript",
-  "Stack.Category1.Item3": "Tailwind",
-  "Stack.Category1.Item4": "Next.js",
-  "Stack.Category2": "Backend",
-  "Stack.Category2.Item1": "Node.js",
-  "Stack.Category2.Item2": "NestJS",
-  "Stack.Category2.Item3": "PostgreSQL",
-  "Stack.Category2.Item4": "Prisma",
-  "Stack.Category3": "DevOps",
-  "Stack.Category3.Item1": "Docker",
-  "Stack.Category3.Item2": "CI/CD",
-  "Stack.Category3.Item3": "Vercel",
-  "Stack.Category3.Item4": "AWS",
-  "Stack.Category4": "Data",
-  "Stack.Category4.Item1": "Metabase",
-  "Stack.Category4.Item2": "Segment",
-  "Stack.Category4.Item3": "Analytics",
-  "Stack.Category4.Item4": "BigQuery",
-  "Testimonials.Eyebrow": "Testimonials",
-  "Testimonials.Title": "Clients who recommend the process.",
-  "Testimonials.Subtitle": "Long-term relationships built on clarity and results.",
-  "Testimonials.Card1.Name": "Camila R.",
-  "Testimonials.Card1.Role": "Founder, HealthTech",
-  "Testimonials.Card1.Quote": "We went from idea to MVP in 6 weeks. The roadmap and execution were flawless.",
-  "Testimonials.Card2.Name": "Luis M.",
-  "Testimonials.Card2.Role": "COO, Logistics",
-  "Testimonials.Card2.Quote": "We automated critical processes and now the team works with clear metrics.",
-  "Testimonials.Card3.Name": "Andrea P.",
-  "Testimonials.Card3.Role": "Head of Product, EdTech",
-  "Testimonials.Card3.Quote": "Communication was constant and every sprint delivered real value.",
-  "Pricing.Eyebrow": "Pricing",
-  "Pricing.Title": "Clear plans for each stage.",
-  "Pricing.Subtitle": "We align scope, deliverables, and timelines before starting.",
-  "Pricing.Plan1.Name": "MVP",
-  "Pricing.Plan1.Price": "From $2,500",
-  "Pricing.Plan1.Description": "Ideal to validate an idea quickly.",
-  "Pricing.Plan1.Feature1": "Express discovery",
-  "Pricing.Plan1.Feature2": "Functional prototype",
-  "Pricing.Plan1.Feature3": "Delivery in 4-6 weeks",
-  "Pricing.Plan2.Name": "Product",
-  "Pricing.Plan2.Price": "From $6,000",
-  "Pricing.Plan2.Description": "Full product ready to scale.",
-  "Pricing.Plan2.Feature1": "Detailed UX/UI",
-  "Pricing.Plan2.Feature2": "Admin panel + analytics",
-  "Pricing.Plan2.Feature3": "Delivery in 8-12 weeks",
-  "Pricing.Plan3.Name": "Maintenance",
-  "Pricing.Plan3.Price": "From $900/month",
-  "Pricing.Plan3.Description": "Continuous evolution and support.",
-  "Pricing.Plan3.Feature1": "Monthly sprints",
-  "Pricing.Plan3.Feature2": "Monitoring and improvements",
-  "Pricing.Plan3.Feature3": "Priority support",
-  "Pricing.Button": "Schedule a call",
-  "FAQ.Eyebrow": "FAQ",
-  "FAQ.Title": "Quick answers to common questions.",
-  "FAQ.Q1": "What technologies do you use?",
-  "FAQ.A1": "React, TypeScript, Node, Postgres, and cloud services depending on the case.",
-  "FAQ.Q2": "Can you integrate with my team?",
-  "FAQ.A2": "Yes, I work as an extension of your team with daily communication.",
-  "FAQ.Q3": "How do you define scope?",
-  "FAQ.A3": "We run a discovery process to prioritize the highest impact work.",
-  "FAQ.Q4": "Do you deliver source code and ownership?",
-  "FAQ.A4": "Yes. The codebase and documentation stay in your repository.",
-  "FAQ.Q5": "What do you need to start?",
-  "FAQ.A5": "A clear problem statement and a business owner.",
-  "FAQ.Q6": "Do you offer ongoing support?",
-  "FAQ.A6": "Yes, with monthly plans to evolve and monitor.",
-  "Contact.Eyebrow": "Contact",
-  "Contact.Title": "Let us talk about your next product.",
-  "Contact.Subtitle": "Share what you need and I will prepare a proposal with scope, timing, and budget.",
-  "Contact.Button.Whatsapp": "WhatsApp",
-  "Contact.Button.LinkedIn": "LinkedIn",
-  "Contact.Success": "Thanks. I will reply within 24 hours.",
-  "Contact.Form.Aria": "Contact form",
-  "Contact.Form.Name": "Name",
-  "Contact.Form.Email": "Email",
-  "Contact.Form.Company": "Company",
-  "Contact.Form.Message": "Message",
-  "Contact.Form.Submit": "Send message",
-  "Contact.Error.NameRequired": "Name is required.",
-  "Contact.Error.EmailRequired": "Email is required.",
-  "Contact.Error.EmailInvalid": "Email is invalid.",
-  "Contact.Error.MessageRequired": "Message is required.",
-  "Footer.Title": "Custom software",
-  "Footer.Description": "Custom software developer for teams seeking real impact.",
-  "Footer.Rights": "(c) 2026 Raul Villate. All rights reserved.",
-  "Footer.Social.LinkedIn": "LinkedIn",
-  "Footer.Social.GitHub": "GitHub",
-  "Footer.Social.Behance": "Behance"
+  "Global": {
+    "nameDeveloper": "Raul Villate",
+    "firstNameDeveloper": "Raul",
+    "lastNameDeveloper": "Villate"
+  },
+  "Title": {
+    "repository": "Software Developer Portfolio"
+  },
+  "Nav": {
+    "brand": "Custom software",
+    "aria": "Main navigation",
+    "openMenu": "Open menu",
+    "closeMenu": "Close menu",
+    "notifications": "View notifications",
+    "userMenu": "Open user menu",
+    "profile": "Your profile",
+    "settings": "Settings",
+    "signOut": "Sign out",
+    "logoAlt": "Company logo",
+    "items": [
+      { "id": "hero", "label": "Home" },
+      { "id": "services", "label": "Services" },
+      { "id": "projects", "label": "Projects" },
+      { "id": "process", "label": "Process" },
+      { "id": "stack", "label": "Stack" },
+      { "id": "testimonials", "label": "Testimonials" },
+      { "id": "pricing", "label": "Pricing" },
+      { "id": "faq", "label": "FAQ" },
+      { "id": "contact", "label": "Contact" },
+      { "id": "footer", "label": "Footer" }
+    ]
+  },
+  "Hero": {
+    "hello": "Hello i'm",
+    "description": "Full Stack Software Developer",
+    "profile": "I am a backend programmer with experience in developing enterprise applications, specializing in technologies such as Java, Spring Boot, JPA, Hibernate, Maven, and Gradle, as well as managing relational databases like PostgreSQL, Oracle, and MySQL. I have been involved in designing and maintaining web applications from scratch, integrations through Web Services, and projects in the banking sector, providing robust, scalable, and quality-oriented solutions. I also have experience in C#, Visual Basic, JavaScript, and Python, as well as version control with GitHub and GitLab. I am characterized by an analytical approach, commitment to good development practices, and a constant motivation for learning and continuous improvement in enterprise technology environments.",
+    "eyebrow": "Custom software developer",
+    "title": "I build digital products that turn ideas into revenue.",
+    "subtitle": "I design, develop, and guide teams to launch fast, secure, and scalable solutions.",
+    "cta": {
+      "primary": "Request a quote",
+      "secondary": "View projects"
+    },
+    "bullets": [
+      "Custom software focused on business outcomes and users.",
+      "Biweekly sprints with clear, measurable progress.",
+      "Scalable architecture ready to grow with your company."
+    ],
+    "highlights": {
+      "specialtyLabel": "Specialty",
+      "specialtyValue": "MVPs and SaaS products",
+      "deliveryLabel": "Delivery time",
+      "deliveryValue": "4-10 weeks depending on scope"
+    },
+    "quote": {
+      "text": "I focus on understanding your business before writing code. The goal is a product that works and sells.",
+      "name": "Raul Villate"
+    },
+    "imageAlt": "Profile photo"
+  },
+  "Services": {
+    "eyebrow": "Services",
+    "title": "Complete solutions to build and scale software.",
+    "subtitle": "From strategy to launch and continuous evolution.",
+    "cards": [
+      {
+        "title": "Discovery and strategy",
+        "description": "Workshops to define goals, scope, risks, and roadmap."
+      },
+      {
+        "title": "MVP and prototyping",
+        "description": "Rapid design and build to validate market fit."
+      },
+      {
+        "title": "Full stack development",
+        "description": "Frontend, backend, and resilient APIs."
+      },
+      {
+        "title": "Integrations and automation",
+        "description": "Connect CRMs, payments, analytics, and workflows."
+      },
+      {
+        "title": "Audits and optimization",
+        "description": "Improve architecture, security, and UX."
+      },
+      {
+        "title": "Continuous support",
+        "description": "Maintenance with ongoing improvements and metrics."
+      }
+    ]
+  },
+  "Projects": {
+    "eyebrow": "Projects",
+    "title": "Measurable results for real products.",
+    "subtitle": "Each project starts with a business problem and ends with impact.",
+    "labels": {
+      "problem": "Problem:",
+      "solution": "Solution:",
+      "impact": "Impact:"
+    },
+    "buttons": ["Demo", "Case Study", "GitHub"],
+    "cards": [
+      {
+        "name": "B2B logistics platform",
+        "problem": "Manual quotes and 48h response times.",
+        "solution": "Automated workflow with client portal and pricing engine.",
+        "impact": "Cut response to 4h and increased conversions by 32%.",
+        "stack": ["React", "Node", "PostgreSQL"]
+      },
+      {
+        "name": "Academic management SaaS",
+        "problem": "Spreadsheet processes and low traceability.",
+        "solution": "Dashboard with roles, reports, and payment automation.",
+        "impact": "Saved 120 hours/month and reduced errors by 60%.",
+        "stack": ["Next.js", "NestJS", "Stripe"]
+      },
+      {
+        "name": "Technical services marketplace",
+        "problem": "Low visibility and vendor coordination issues.",
+        "solution": "Web app with matching and real-time tracking.",
+        "impact": "Average ticket increased by 24%.",
+        "stack": ["React", "Firebase", "Tailwind"]
+      }
+    ]
+  },
+  "Process": {
+    "eyebrow": "Process",
+    "title": "A clear path forward.",
+    "subtitle": "Transparent steps so you always know what is being built.",
+    "steps": [
+      {
+        "title": "Diagnosis",
+        "description": "Interviews and analysis of business, users, and competition."
+      },
+      {
+        "title": "Scope definition",
+        "description": "Prioritize features and align on a delivery roadmap."
+      },
+      {
+        "title": "Prototype",
+        "description": "Wireframes and UX validation before building."
+      },
+      {
+        "title": "Development",
+        "description": "Iterative build with biweekly demos."
+      },
+      {
+        "title": "Quality",
+        "description": "Testing, performance, and security before launch."
+      },
+      {
+        "title": "Evolution",
+        "description": "Monitoring, continuous improvements, and new features."
+      }
+    ]
+  },
+  "Stack": {
+    "eyebrow": "Stack",
+    "title": "Modern, proven technology.",
+    "subtitle": "Tools chosen for your business goals, not just trends.",
+    "groups": [
+      {
+        "category": "Frontend",
+        "items": ["React", "TypeScript", "Tailwind", "Next.js"]
+      },
+      {
+        "category": "Backend",
+        "items": ["Node.js", "NestJS", "PostgreSQL", "Prisma"]
+      },
+      {
+        "category": "DevOps",
+        "items": ["Docker", "CI/CD", "Vercel", "AWS"]
+      },
+      {
+        "category": "Data",
+        "items": ["Metabase", "Segment", "Analytics", "BigQuery"]
+      }
+    ]
+  },
+  "Testimonials": {
+    "eyebrow": "Testimonials",
+    "title": "Clients who recommend the process.",
+    "subtitle": "Long-term relationships built on clarity and results.",
+    "cards": [
+      {
+        "name": "Camila R.",
+        "role": "Founder, HealthTech",
+        "quote": "We went from idea to MVP in 6 weeks. The roadmap and execution were flawless."
+      },
+      {
+        "name": "Luis M.",
+        "role": "COO, Logistics",
+        "quote": "We automated critical processes and now the team works with clear metrics."
+      },
+      {
+        "name": "Andrea P.",
+        "role": "Head of Product, EdTech",
+        "quote": "Communication was constant and every sprint delivered real value."
+      }
+    ]
+  },
+  "Pricing": {
+    "eyebrow": "Pricing",
+    "title": "Clear plans for each stage.",
+    "subtitle": "We align scope, deliverables, and timelines before starting.",
+    "button": "Schedule a call",
+    "plans": [
+      {
+        "name": "MVP",
+        "price": "From $2,500",
+        "description": "Ideal to validate an idea quickly.",
+        "features": ["Express discovery", "Functional prototype", "Delivery in 4-6 weeks"]
+      },
+      {
+        "name": "Product",
+        "price": "From $6,000",
+        "description": "Full product ready to scale.",
+        "features": ["Detailed UX/UI", "Admin panel + analytics", "Delivery in 8-12 weeks"]
+      },
+      {
+        "name": "Maintenance",
+        "price": "From $900/month",
+        "description": "Continuous evolution and support.",
+        "features": ["Monthly sprints", "Monitoring and improvements", "Priority support"]
+      }
+    ]
+  },
+  "FAQ": {
+    "eyebrow": "FAQ",
+    "title": "Quick answers to common questions.",
+    "items": [
+      {
+        "question": "What technologies do you use?",
+        "answer": "React, TypeScript, Node, Postgres, and cloud services depending on the case."
+      },
+      {
+        "question": "Can you integrate with my team?",
+        "answer": "Yes, I work as an extension of your team with daily communication."
+      },
+      {
+        "question": "How do you define scope?",
+        "answer": "We run a discovery process to prioritize the highest impact work."
+      },
+      {
+        "question": "Do you deliver source code and ownership?",
+        "answer": "Yes. The codebase and documentation stay in your repository."
+      },
+      {
+        "question": "What do you need to start?",
+        "answer": "A clear problem statement and a business owner."
+      },
+      {
+        "question": "Do you offer ongoing support?",
+        "answer": "Yes, with monthly plans to evolve and monitor."
+      }
+    ]
+  },
+  "Contact": {
+    "eyebrow": "Contact",
+    "title": "Let us talk about your next product.",
+    "subtitle": "Share what you need and I will prepare a proposal with scope, timing, and budget.",
+    "buttons": [
+      { "label": "WhatsApp", "href": "#" },
+      { "label": "LinkedIn", "href": "#" }
+    ],
+    "success": "Thanks. I will reply within 24 hours.",
+    "form": {
+      "aria": "Contact form",
+      "name": "Name",
+      "email": "Email",
+      "company": "Company",
+      "message": "Message",
+      "submit": "Send message"
+    },
+    "errors": {
+      "nameRequired": "Name is required.",
+      "emailRequired": "Email is required.",
+      "emailInvalid": "Email is invalid.",
+      "messageRequired": "Message is required."
+    }
+  },
+  "Footer": {
+    "title": "Custom software",
+    "description": "Custom software developer for teams seeking real impact.",
+    "rights": "(c) 2026 Raul Villate. All rights reserved.",
+    "links": [
+      { "id": "hero", "label": "Home" },
+      { "id": "services", "label": "Services" },
+      { "id": "projects", "label": "Projects" },
+      { "id": "process", "label": "Process" },
+      { "id": "stack", "label": "Stack" },
+      { "id": "testimonials", "label": "Testimonials" },
+      { "id": "pricing", "label": "Pricing" },
+      { "id": "faq", "label": "FAQ" },
+      { "id": "contact", "label": "Contact" }
+    ],
+    "social": [
+      { "label": "LinkedIn", "href": "#" },
+      { "label": "GitHub", "href": "#" },
+      { "label": "Behance", "href": "#" }
+    ]
+  }
 }

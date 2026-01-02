@@ -10,6 +10,11 @@ type FormState = {
 
 type FormErrors = Partial<Record<keyof FormState, string>>
 
+type ContactButton = {
+  label: string
+  href: string
+}
+
 const initialState: FormState = {
   name: '',
   email: '',
@@ -22,16 +27,17 @@ export default function Contact() {
   const [formData, setFormData] = useState<FormState>(initialState)
   const [errors, setErrors] = useState<FormErrors>({})
   const [submitted, setSubmitted] = useState(false)
+  const buttons = t('Contact.buttons', { returnObjects: true }) as ContactButton[]
 
   const validate = (data: FormState) => {
     const nextErrors: FormErrors = {}
-    if (!data.name.trim()) nextErrors.name = t('Contact.Error.NameRequired')
+    if (!data.name.trim()) nextErrors.name = t('Contact.errors.nameRequired')
     if (!data.email.trim()) {
-      nextErrors.email = t('Contact.Error.EmailRequired')
+      nextErrors.email = t('Contact.errors.emailRequired')
     } else if (!/^\S+@\S+\.\S+$/.test(data.email)) {
-      nextErrors.email = t('Contact.Error.EmailInvalid')
+      nextErrors.email = t('Contact.errors.emailInvalid')
     }
-    if (!data.message.trim()) nextErrors.message = t('Contact.Error.MessageRequired')
+    if (!data.message.trim()) nextErrors.message = t('Contact.errors.messageRequired')
     return nextErrors
   }
 
@@ -55,31 +61,27 @@ export default function Contact() {
         <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr]">
           <div className="space-y-4">
             <p className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">
-              {t('Contact.Eyebrow')}
+              {t('Contact.eyebrow')}
             </p>
             <h2 className="text-3xl font-semibold text-slate-900">
-              {t('Contact.Title')}
+              {t('Contact.title')}
             </h2>
-            <p className="text-slate-600">{t('Contact.Subtitle')}</p>
+            <p className="text-slate-600">{t('Contact.subtitle')}</p>
             <div className="flex flex-wrap gap-3">
-              <a
-                href="#"
-                onClick={(event) => event.preventDefault()}
-                className="rounded-full border border-slate-200 px-4 py-2 text-sm text-slate-700 transition hover:border-slate-300 hover:text-slate-900"
-              >
-                {t('Contact.Button.Whatsapp')}
-              </a>
-              <a
-                href="#"
-                onClick={(event) => event.preventDefault()}
-                className="rounded-full border border-slate-200 px-4 py-2 text-sm text-slate-700 transition hover:border-slate-300 hover:text-slate-900"
-              >
-                {t('Contact.Button.LinkedIn')}
-              </a>
+              {buttons.map((button) => (
+                <a
+                  key={button.label}
+                  href={button.href}
+                  onClick={(event) => event.preventDefault()}
+                  className="rounded-full border border-slate-200 px-4 py-2 text-sm text-slate-700 transition hover:border-slate-300 hover:text-slate-900"
+                >
+                  {button.label}
+                </a>
+              ))}
             </div>
             {submitted && (
               <div className="rounded-2xl border border-emerald-200 bg-emerald-50 px-4 py-3 text-sm text-emerald-700">
-                {t('Contact.Success')}
+                {t('Contact.success')}
               </div>
             )}
           </div>
@@ -87,11 +89,11 @@ export default function Contact() {
           <form
             onSubmit={handleSubmit}
             className="rounded-2xl border border-slate-200 bg-slate-50 p-6"
-            aria-label={t('Contact.Form.Aria')}
+            aria-label={t('Contact.form.aria')}
           >
             <div className="grid gap-4">
               <label className="text-sm font-semibold text-slate-700">
-                {t('Contact.Form.Name')}
+                {t('Contact.form.name')}
                 <input
                   type="text"
                   name="name"
@@ -109,7 +111,7 @@ export default function Contact() {
                 )}
               </label>
               <label className="text-sm font-semibold text-slate-700">
-                {t('Contact.Form.Email')}
+                {t('Contact.form.email')}
                 <input
                   type="email"
                   name="email"
@@ -127,7 +129,7 @@ export default function Contact() {
                 )}
               </label>
               <label className="text-sm font-semibold text-slate-700">
-                {t('Contact.Form.Company')}
+                {t('Contact.form.company')}
                 <input
                   type="text"
                   name="company"
@@ -137,7 +139,7 @@ export default function Contact() {
                 />
               </label>
               <label className="text-sm font-semibold text-slate-700">
-                {t('Contact.Form.Message')}
+                {t('Contact.form.message')}
                 <textarea
                   name="message"
                   rows={4}
@@ -159,7 +161,7 @@ export default function Contact() {
               type="submit"
               className="mt-6 w-full rounded-full bg-slate-900 px-4 py-3 text-sm font-semibold text-white transition hover:bg-slate-800"
             >
-              {t('Contact.Form.Submit')}
+              {t('Contact.form.submit')}
             </button>
           </form>
         </div>

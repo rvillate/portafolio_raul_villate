@@ -4,7 +4,7 @@ function Services() {
   const { t } = useTranslation()
   return (
     <>
-      <div>{t('Nav.Services')}</div>
+      <div>{t('Services.title')}</div>
     </>
   )
 }
