@@ -46,7 +46,7 @@ export default function Navbar() {
   const handleNavClick = () => setMobileOpen(false)
 
   return (
-    <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-900/80 backdrop-blur">
+    <header className="sticky top-0 z-50 border-b border-white/10 bg-slate-900/80 text-white backdrop-blur">
       <nav
         className="mx-auto flex h-16 max-w-6xl items-center justify-between px-6"
         aria-label="Navegacion principal"
@@ -58,7 +58,7 @@ export default function Navbar() {
           <span className="text-sm font-semibold tracking-wide">Software a la medida</span>
         </a>
 
-        <div className="hidden items-center gap-2 lg:flex">
+        <div className="hidden items-center gap-2 text-white lg:flex">
           {NAV_ITEMS.map((item) => {
             const isActive = activeId === item.id
             return (
@@ -68,10 +68,10 @@ export default function Navbar() {
                 onClick={handleNavClick}
                 aria-current={isActive ? 'page' : undefined}
                 className={[
-                  'rounded-full px-3 py-1.5 text-sm font-medium transition',
+                  'rounded-full px-3 py-1.5 text-sm font-medium text-white transition',
                   isActive
                     ? 'bg-white/15 text-white'
-                    : 'text-slate-200 hover:bg-white/10 hover:text-white',
+                    : 'text-white/80 hover:bg-white/10 hover:text-white',
                 ].join(' ')}
               >
                 {item.label}
@@ -93,7 +93,7 @@ export default function Navbar() {
       </nav>
 
       {mobileOpen && (
-        <div id="mobile-menu" className="border-t border-white/10 bg-slate-900/95 lg:hidden">
+        <div id="mobile-menu" className="border-t border-white/10 bg-slate-900/95 text-white lg:hidden">
           <div className="mx-auto flex max-w-6xl flex-col gap-2 px-6 py-4">
             {NAV_ITEMS.map((item) => {
               const isActive = activeId === item.id
@@ -104,10 +104,10 @@ export default function Navbar() {
                   onClick={handleNavClick}
                   aria-current={isActive ? 'page' : undefined}
                   className={[
-                    'rounded-lg px-3 py-2 text-sm font-medium transition',
+                    'rounded-lg px-3 py-2 text-sm font-medium text-white transition',
                     isActive
                       ? 'bg-white/15 text-white'
-                      : 'text-slate-200 hover:bg-white/10 hover:text-white',
+                      : 'text-white/80 hover:bg-white/10 hover:text-white',
                   ].join(' ')}
                 >
                   {item.label}
