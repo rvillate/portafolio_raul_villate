@@ -9,7 +9,7 @@ export default function Services() {
   const { t } = useTranslation()
   const cards = t('Services.cards', { returnObjects: true }) as ServiceCard[]
   return (
-    <section id="services" className="scroll-mt-24 bg-slate-50 py-20 sm:py-24">
+    <section id="services" className="scroll-mt-24 bg-slate-200 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-6">
         <div className="max-w-2xl">
           <p className="text-sm font-semibold uppercase tracking-[0.2em] text-slate-500">

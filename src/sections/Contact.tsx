@@ -57,7 +57,7 @@ export default function Contact() {
   }
 
   return (
-    <section id="contact" className="scroll-mt-24 bg-white py-20 sm:py-24">
+    <section id="contact" className="scroll-mt-24 bg-slate-200 py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-6">
         <div className="grid gap-10 lg:grid-cols-[1fr_1.1fr]">
           <div className="space-y-4">
