@@ -1,17 +1,22 @@
 import { useTranslation } from 'react-i18next'
 
+type ProjectLink = {
+  label: string
+  href: string
+}
+
 type ProjectCard = {
   name: string
   problem: string
   solution: string
   impact: string
   stack: string[]
+  links?: ProjectLink[]
 }
 
 export default function Projects() {
   const { t } = useTranslation()
   const cards = t('Projects.cards', { returnObjects: true }) as ProjectCard[]
-  const buttons = t('Projects.buttons', { returnObjects: true }) as string[]
   return (
     <section id="projects" className="scroll-mt-24 bg-white py-20 sm:py-24">
       <div className="mx-auto max-w-6xl px-6">
@@ -57,18 +62,21 @@ export default function Projects() {
                   ))}
                 </div>
               </div>
-              <div className="mt-6 flex flex-wrap gap-3 text-sm">
-                {buttons.map((label) => (
-                  <a
-                    key={label}
-                    href="#"
-                    onClick={(event) => event.preventDefault()}
-                    className="rounded-full border border-slate-200 px-4 py-2 text-slate-600 transition hover:border-slate-300 hover:text-slate-900"
-                  >
-                    {label}
-                  </a>
-                ))}
-              </div>
+              {project.links && project.links.length > 0 && (
+                <div className="mt-6 flex flex-wrap gap-3 text-sm">
+                  {project.links.map((link) => (
+                    <a
+                      key={`${project.name}-${link.href}`}
+                      href={link.href}
+                      target="_blank"
+                      rel="noreferrer"
+                      className="rounded-full border border-slate-200 px-4 py-2 text-slate-600 transition hover:border-slate-300 hover:text-slate-900"
+                    >
+                      {link.label}
+                    </a>
+                  ))}
+                </div>
+              )}
             </article>
           ))}
         </div>

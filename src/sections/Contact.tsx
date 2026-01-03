@@ -28,6 +28,7 @@ export default function Contact() {
   const [errors, setErrors] = useState<FormErrors>({})
   const [submitted, setSubmitted] = useState(false)
   const buttons = t('Contact.buttons', { returnObjects: true }) as ContactButton[]
+  const isExternalLink = (href: string) => href.startsWith('http')
 
   const validate = (data: FormState) => {
     const nextErrors: FormErrors = {}
@@ -72,7 +73,8 @@ export default function Contact() {
                 <a
                   key={button.label}
                   href={button.href}
-                  onClick={(event) => event.preventDefault()}
+                  target={isExternalLink(button.href) ? '_blank' : undefined}
+                  rel={isExternalLink(button.href) ? 'noreferrer' : undefined}
                   className="rounded-full border border-slate-200 px-4 py-2 text-sm text-slate-700 transition hover:border-slate-300 hover:text-slate-900"
                 >
                   {button.label}

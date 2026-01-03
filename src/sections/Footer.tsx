@@ -14,6 +14,7 @@ export default function Footer() {
   const { t } = useTranslation()
   const links = t('Footer.links', { returnObjects: true }) as FooterLink[]
   const socials = t('Footer.social', { returnObjects: true }) as SocialLink[]
+  const isExternalLink = (href: string) => href.startsWith('http')
   return (
     <footer id="footer" className="scroll-mt-24 border-t border-slate-200 bg-slate-900 py-12">
       <div className="mx-auto max-w-6xl px-6">
@@ -41,7 +42,8 @@ export default function Footer() {
               <a
                 key={item.label}
                 href={item.href}
-                onClick={(event) => event.preventDefault()}
+                target={isExternalLink(item.href) ? '_blank' : undefined}
+                rel={isExternalLink(item.href) ? 'noreferrer' : undefined}
                 className="hover:text-white"
               >
                 {item.label}

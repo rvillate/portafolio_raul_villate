@@ -1,14 +1,14 @@
 {
   "Global": {
-    "nameDeveloper": "Raul Villate",
-    "firstNameDeveloper": "Raul",
-    "lastNameDeveloper": "Villate"
+    "nameDeveloper": "Raul Fabian Villate Torres",
+    "firstNameDeveloper": "Raul Fabian",
+    "lastNameDeveloper": "Villate Torres"
   },
   "Title": {
-    "repository": "Software Developer Portfolio"
+    "repository": "Portafolio de Raul Fabian Villate Torres"
   },
   "Nav": {
-    "brand": "Software a la medida",
+    "brand": "Raul Villate",
     "aria": "Navegacion principal",
     "openMenu": "Abrir menu",
     "closeMenu": "Cerrar menu",
@@ -17,254 +17,153 @@
     "profile": "Tu perfil",
     "settings": "Configuracion",
     "signOut": "Cerrar sesion",
-    "logoAlt": "Logo de la empresa",
+    "logoAlt": "Logo personal",
     "items": [
       { "id": "hero", "label": "Inicio" },
-      { "id": "services", "label": "Servicios" },
+      { "id": "services", "label": "Perfil" },
       { "id": "projects", "label": "Proyectos" },
-      { "id": "process", "label": "Proceso" },
-      { "id": "stack", "label": "Stack" },
-      { "id": "testimonials", "label": "Testimonios" },
-      { "id": "pricing", "label": "Como cotizo" },
-      { "id": "faq", "label": "FAQ" },
-      { "id": "contact", "label": "Contacto" },
-      { "id": "footer", "label": "Footer" }
+      { "id": "process", "label": "Sectores" },
+      { "id": "stack", "label": "Tecnologias" },
+      { "id": "contact", "label": "Contacto" }
     ]
   },
   "Hero": {
     "hello": "Hola, soy",
-    "description": "Desarrollador de Software Full Stack",
-    "profile": "Soy programador backend con experiencia en el desarrollo de aplicaciones empresariales, especializado en tecnologias como Java, Spring Boot, JPA, Hibernate, Maven y Gradle, asi como en el manejo de bases de datos relacionales como PostgreSQL, Oracle y MySQL. He participado en el diseno y mantenimiento de aplicaciones web desde cero, integraciones mediante Web Services, y proyectos del sector bancario, aportando soluciones robustas, escalables y orientadas a la calidad. Cuento ademas con experiencia en C#, Visual Basic, JavaScript y Python, asi como en control de versiones con GitHub y GitLab. Me caracterizo por un enfoque analitico, compromiso con buenas practicas de desarrollo y una constante motivacion por el aprendizaje y la mejora continua en entornos tecnologicos empresariales.",
+    "description": "Estudiante de Ingenieria Electronica y desarrollador de software",
+    "profile": "Desarrollador de software a la medida con experiencia en Java, Spring Boot, Angular, React, bases de datos relacionales y APIs REST. Con conocimientos adicionales en .NET, WPF, Selenium y Firebase.",
     "eyebrow": "Desarrollador de software a la medida",
-    "title": "Construyo productos digitales que convierten ideas en ingresos.",
-    "subtitle": "Diseno, desarrollo y acompano equipos para lanzar soluciones rapidas, seguras y escalables.",
+    "title": "Raul Fabian Villate Torres",
+    "subtitle": "Estudiante de Ingenieria Electronica con experiencia en soluciones empresariales y automatizacion.",
     "cta": {
-      "primary": "Cotizar",
+      "primary": "Contactar",
       "secondary": "Ver proyectos"
     },
     "bullets": [
-      "Software a la medida enfocado en negocio y usuarios.",
-      "Sprints quincenales con avances claros y medibles.",
-      "Arquitectura escalable lista para crecer con tu empresa."
+      "Backend empresarial con Java, Spring Boot y JPA.",
+      "Frontend con Angular y React, control de versiones con Git.",
+      "Experiencia en banca, HR Tech y Smart Cities / GovTech."
     ],
     "highlights": {
       "specialtyLabel": "Especialidad",
-      "specialtyValue": "MVPs y productos SaaS",
-      "deliveryLabel": "Tiempo de entrega",
-      "deliveryValue": "4-10 semanas segun alcance"
+      "specialtyValue": "Aplicaciones empresariales seguras",
+      "deliveryLabel": "Enfoque",
+      "deliveryValue": "Transacciones, trazabilidad y calidad."
     },
     "quote": {
-      "text": "Busco entender tu negocio antes de escribir codigo. El objetivo es que el producto funcione y venda.",
-      "name": "Raul Villate"
+      "text": "Busco construir soluciones claras, mantenibles y orientadas al negocio.",
+      "name": "Raul Fabian Villate Torres"
     },
-    "imageAlt": "Foto de perfil"
+    "imageAlt": "Foto de perfil de Raul Fabian Villate Torres"
   },
   "Services": {
-    "eyebrow": "Servicios",
-    "title": "Soluciones completas para construir y escalar software.",
-    "subtitle": "De la estrategia al despliegue y la evolucion del producto.",
+    "eyebrow": "Perfil profesional",
+    "title": "Desarrollo software a la medida para necesidades reales.",
+    "subtitle": "Experiencia en backend, frontend, bases de datos y reportes empresariales.",
     "cards": [
       {
-        "title": "Descubrimiento y estrategia",
-        "description": "Workshops para definir objetivos, alcance, riesgos y roadmap."
+        "title": "Backend empresarial (Java/Spring)",
+        "description": "Servicios REST con Spring Boot, JPA, Maven y Gradle para aplicaciones criticas."
       },
       {
-        "title": "MVP y prototipos",
-        "description": "Diseno y desarrollo rapido para validar mercado y usuarios."
+        "title": "Frontend web (Angular/React)",
+        "description": "Interfaces para plataformas web y mantenimiento evolutivo."
       },
       {
-        "title": "Desarrollo full stack",
-        "description": "Frontend, backend y APIs robustas enfocadas en performance."
+        "title": "Bases de datos relacionales",
+        "description": "Oracle, PostgreSQL y MySQL con enfoque en transacciones."
       },
       {
-        "title": "Integraciones y automatizacion",
-        "description": "Conecta CRMs, pagos, analitica y flujos internos."
+        "title": "Reporteria y automatizacion",
+        "description": "JasperSoft Studio y automatizacion con Excel/Outlook."
       },
       {
-        "title": "Auditorias y optimizacion",
-        "description": "Mejora de arquitectura, seguridad y experiencia de usuario."
+        "title": "Integraciones y middleware",
+        "description": "Integracion con sistemas existentes y despliegues en WebLogic."
       },
       {
-        "title": "Soporte evolutivo",
-        "description": "Mantenimiento con mejoras continuas y metricas."
+        "title": "Tecnologias complementarias",
+        "description": "Visual Basic, C#, .NET, Xamarin, WPF, Selenium y Firebase."
       }
     ]
   },
   "Projects": {
     "eyebrow": "Proyectos",
-    "title": "Resultados medibles en productos reales.",
-    "subtitle": "Cada proyecto parte de un problema de negocio y termina con impacto medible.",
+    "title": "Soluciones reales construidas y documentadas.",
+    "subtitle": "Proyectos personales que muestran automatizacion y ejecucion remota.",
     "labels": {
-      "problem": "Problema:",
-      "solution": "Solucion:",
-      "impact": "Impacto:"
+      "problem": "Objetivo:",
+      "solution": "Implementacion:",
+      "impact": "Resultado:"
     },
-    "buttons": ["Demo", "Caso", "GitHub"],
     "cards": [
       {
-        "name": "Plataforma B2B para logistica",
-        "problem": "Cotizaciones manuales y tiempos de respuesta de 48h.",
-        "solution": "Workflow automatizado con panel de clientes y motor de precios.",
-        "impact": "Redujo tiempos a 4h y aumento conversiones 32%.",
-        "stack": ["React", "Node", "PostgreSQL"]
+        "name": "Report Generator con Outlook y Excel (.NET)",
+        "problem": "Automatizar la generacion de informes desde Outlook hacia Excel con trazabilidad.",
+        "solution": "Cliente de solicitudes y servicio en PC remoto que procesa una cola en MySQL y ejecuta plantillas/macros.",
+        "impact": "Notificaciones por correo con estado y archivos finales; logs para seguimiento.",
+        "stack": ["C#", ".NET", "MySQL", "Outlook", "Excel"],
+        "links": [
+          { "label": "GitHub", "href": "https://github.com/rvillate/report-generator-outlook-excel-remote" }
+        ]
       },
       {
-        "name": "SaaS de gestion academica",
-        "problem": "Procesos en hojas de calculo y baja trazabilidad.",
-        "solution": "Dashboard con roles, reportes y automatizacion de pagos.",
-        "impact": "Ahorro de 120 horas/mes y reduccion de errores 60%.",
-        "stack": ["Next.js", "NestJS", "Stripe"]
-      },
-      {
-        "name": "Marketplace de servicios tecnicos",
-        "problem": "Baja visibilidad y coordinacion con proveedores.",
-        "solution": "App web con matching y seguimiento en tiempo real.",
-        "impact": "Incremento del ticket promedio en 24%.",
-        "stack": ["React", "Firebase", "Tailwind"]
+        "name": "Ejecutor de tareas remotas (WPF + MySQL)",
+        "problem": "Gestionar tareas pendientes desde MySQL y ejecutarlas segun estado.",
+        "solution": "App WPF configurable que lee tareas, ejecuta comandos CMD y muestra mensajes.",
+        "impact": "Ejecucion visible u oculta con trazabilidad basica de cada tarea.",
+        "stack": ["C#", ".NET", "WPF", "MySQL"],
+        "links": [
+          { "label": "GitHub", "href": "https://github.com/rvillate/EjecutaComandosRemote" }
+        ]
       }
     ]
   },
   "Process": {
-    "eyebrow": "Proceso",
-    "title": "Un camino claro para avanzar.",
-    "subtitle": "Proceso transparente para saber que se esta construyendo en cada etapa.",
+    "eyebrow": "Sectores",
+    "title": "Tipos de clientes en los que he trabajado",
+    "subtitle": "Experiencia en plataformas criticas y de alto impacto.",
     "steps": [
       {
-        "title": "Diagnostico",
-        "description": "Entrevistas y analisis del negocio, usuarios y competencia."
+        "title": "Banca empresarial",
+        "description": "Aplicaciones bancarias con foco en seguridad, transacciones y trazabilidad."
       },
       {
-        "title": "Definicion de alcance",
-        "description": "Priorizacion de funcionalidades y roadmap de entregas."
+        "title": "HR Tech",
+        "description": "Plataformas de seleccion y gestion de candidatos para reclutamiento."
       },
       {
-        "title": "Prototipo",
-        "description": "Wireframes y UX para validar flujos antes de construir."
-      },
-      {
-        "title": "Desarrollo",
-        "description": "Construccion iterativa con demos quincenales."
-      },
-      {
-        "title": "Calidad",
-        "description": "Testing, performance y seguridad antes del lanzamiento."
-      },
-      {
-        "title": "Evolucion",
-        "description": "Monitoreo, mejoras continuas y nuevas funcionalidades."
+        "title": "Smart Cities / GovTech",
+        "description": "Sistemas de gestion vial e incidentes para ciudades inteligentes."
       }
     ]
   },
   "Stack": {
-    "eyebrow": "Stack",
-    "title": "Tecnologias modernas y probadas.",
-    "subtitle": "Herramientas segun objetivos de negocio, no solo por tendencia.",
+    "eyebrow": "Tecnologias",
+    "title": "Herramientas y lenguajes que uso.",
+    "subtitle": "Experiencia laboral, conocimientos adicionales y aprendizaje continuo.",
     "groups": [
       {
-        "category": "Frontend",
-        "items": ["React", "TypeScript", "Tailwind", "Next.js"]
+        "category": "Experiencia laboral",
+        "items": ["Java", "Spring Boot", "JPA", "Maven", "Gradle", "Angular", "React", "Git", "JasperSoft Studio", "Oracle", "PostgreSQL", "MySQL", "WebLogic", "API REST"]
       },
       {
-        "category": "Backend",
-        "items": ["Node.js", "NestJS", "PostgreSQL", "Prisma"]
+        "category": "Conocimientos adicionales",
+        "items": ["Visual Basic", "C#", ".NET", "Xamarin", "WPF", "Selenium", "Firebase Storage", "Firebase Realtime Database"]
       },
       {
-        "category": "DevOps",
-        "items": ["Docker", "CI/CD", "Vercel", "AWS"]
-      },
-      {
-        "category": "Data",
-        "items": ["Metabase", "Segment", "Analytics", "BigQuery"]
-      }
-    ]
-  },
-  "Testimonials": {
-    "eyebrow": "Testimonios",
-    "title": "Clientes que recomiendan el proceso.",
-    "subtitle": "Relaciones de largo plazo basadas en claridad y resultados.",
-    "cards": [
-      {
-        "name": "Camila R.",
-        "role": "Founder, HealthTech",
-        "quote": "Pasamos de idea a MVP en 6 semanas. El roadmap y la ejecucion fueron impecables."
-      },
-      {
-        "name": "Luis M.",
-        "role": "COO, Logistica",
-        "quote": "Automatizamos procesos criticos y ahora el equipo opera con metricas claras."
-      },
-      {
-        "name": "Andrea P.",
-        "role": "Head of Product, EdTech",
-        "quote": "La comunicacion fue constante y cada sprint entrego valor real."
-      }
-    ]
-  },
-  "Pricing": {
-    "eyebrow": "Como cotizo",
-    "title": "Planes claros segun tu momento.",
-    "subtitle": "Te explico alcance, entregables y tiempos antes de iniciar.",
-    "button": "Agendar llamada",
-    "plans": [
-      {
-        "name": "MVP",
-        "price": "Desde $2,500",
-        "description": "Ideal para validar una idea rapidamente.",
-        "features": ["Discovery express", "Prototipo funcional", "Entrega 4-6 semanas"]
-      },
-      {
-        "name": "Producto",
-        "price": "Desde $6,000",
-        "description": "Producto completo listo para escalar.",
-        "features": ["UX/UI detallado", "Panel admin + analytics", "Entrega 8-12 semanas"]
-      },
-      {
-        "name": "Mantenimiento",
-        "price": "Desde $900/mes",
-        "description": "Evolucion continua y soporte.",
-        "features": ["Sprints mensuales", "Monitoreo y mejoras", "Soporte prioritario"]
-      }
-    ]
-  },
-  "FAQ": {
-    "eyebrow": "FAQ",
-    "title": "Respuestas rapidas a preguntas comunes.",
-    "items": [
-      {
-        "question": "Con que tecnologias trabajas?",
-        "answer": "React, TypeScript, Node, Postgres y servicios cloud segun el caso."
-      },
-      {
-        "question": "Puedes integrarte con mi equipo?",
-        "answer": "Si, trabajo como extension del equipo con comunicacion diaria."
-      },
-      {
-        "question": "Como defines el alcance?",
-        "answer": "Realizamos discovery para priorizar lo que genera mayor impacto."
-      },
-      {
-        "question": "Entregas codigo y propiedad?",
-        "answer": "Si. El codigo fuente y la documentacion quedan en tu repositorio."
-      },
-      {
-        "question": "Que necesito para iniciar?",
-        "answer": "Una idea clara del problema y un responsable de negocio."
-      },
-      {
-        "question": "Ofreces soporte continuo?",
-        "answer": "Si, con planes mensuales para evolucionar y monitorear."
+        "category": "En aprendizaje",
+        "items": ["Docker", "Swarm", "Kubernetes", "Contenedores", "Google Cloud Platform"]
       }
     ]
   },
   "Contact": {
     "eyebrow": "Contacto",
-    "title": "Conversemos sobre tu proximo producto.",
-    "subtitle": "Comparte lo que necesitas y armamos una propuesta con alcance, tiempos y presupuesto.",
+    "title": "Hablamos de tu proyecto?",
+    "subtitle": "Disponible para colaborar en desarrollo a la medida y proyectos empresariales.",
     "buttons": [
-      { "label": "WhatsApp", "href": "#" },
-      { "label": "LinkedIn", "href": "#" }
+      { "label": "GitHub", "href": "https://github.com/rvillate" }
     ],
-    "success": "Gracias. Te respondere en menos de 24 horas.",
+    "success": "Gracias por tu mensaje. Te respondere pronto.",
     "form": {
       "aria": "Formulario de contacto",
       "name": "Nombre",
@@ -281,24 +180,19 @@
     }
   },
   "Footer": {
-    "title": "Software a la medida",
-    "description": "Desarrollador de software a la medida para equipos que buscan impacto real.",
-    "rights": "(c) 2026 Raul Villate. Todos los derechos reservados.",
+    "title": "Raul Fabian Villate Torres",
+    "description": "Desarrollador de software a la medida y estudiante de Ingenieria Electronica.",
+    "rights": "(c) 2026 Raul Fabian Villate Torres. Todos los derechos reservados.",
     "links": [
       { "id": "hero", "label": "Inicio" },
-      { "id": "services", "label": "Servicios" },
+      { "id": "services", "label": "Perfil" },
       { "id": "projects", "label": "Proyectos" },
-      { "id": "process", "label": "Proceso" },
-      { "id": "stack", "label": "Stack" },
-      { "id": "testimonials", "label": "Testimonios" },
-      { "id": "pricing", "label": "Como cotizo" },
-      { "id": "faq", "label": "FAQ" },
+      { "id": "process", "label": "Sectores" },
+      { "id": "stack", "label": "Tecnologias" },
       { "id": "contact", "label": "Contacto" }
     ],
     "social": [
-      { "label": "LinkedIn", "href": "#" },
-      { "label": "GitHub", "href": "#" },
-      { "label": "Behance", "href": "#" }
+      { "label": "GitHub", "href": "https://github.com/rvillate" }
     ]
   }
 }

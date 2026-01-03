@@ -1,14 +1,14 @@
 {
   "Global": {
-    "nameDeveloper": "Raul Villate",
-    "firstNameDeveloper": "Raul",
-    "lastNameDeveloper": "Villate"
+    "nameDeveloper": "Raul Fabian Villate Torres",
+    "firstNameDeveloper": "Raul Fabian",
+    "lastNameDeveloper": "Villate Torres"
   },
   "Title": {
-    "repository": "Software Developer Portfolio"
+    "repository": "Portfolio of Raul Fabian Villate Torres"
   },
   "Nav": {
-    "brand": "Custom software",
+    "brand": "Raul Villate",
     "aria": "Main navigation",
     "openMenu": "Open menu",
     "closeMenu": "Close menu",
@@ -17,254 +17,153 @@
     "profile": "Your profile",
     "settings": "Settings",
     "signOut": "Sign out",
-    "logoAlt": "Company logo",
+    "logoAlt": "Personal logo",
     "items": [
       { "id": "hero", "label": "Home" },
-      { "id": "services", "label": "Services" },
+      { "id": "services", "label": "Profile" },
       { "id": "projects", "label": "Projects" },
-      { "id": "process", "label": "Process" },
+      { "id": "process", "label": "Sectors" },
       { "id": "stack", "label": "Stack" },
-      { "id": "testimonials", "label": "Testimonials" },
-      { "id": "pricing", "label": "Pricing" },
-      { "id": "faq", "label": "FAQ" },
-      { "id": "contact", "label": "Contact" },
-      { "id": "footer", "label": "Footer" }
+      { "id": "contact", "label": "Contact" }
     ]
   },
   "Hero": {
-    "hello": "Hello i'm",
-    "description": "Full Stack Software Developer",
-    "profile": "I am a backend programmer with experience in developing enterprise applications, specializing in technologies such as Java, Spring Boot, JPA, Hibernate, Maven, and Gradle, as well as managing relational databases like PostgreSQL, Oracle, and MySQL. I have been involved in designing and maintaining web applications from scratch, integrations through Web Services, and projects in the banking sector, providing robust, scalable, and quality-oriented solutions. I also have experience in C#, Visual Basic, JavaScript, and Python, as well as version control with GitHub and GitLab. I am characterized by an analytical approach, commitment to good development practices, and a constant motivation for learning and continuous improvement in enterprise technology environments.",
+    "hello": "Hello, I'm",
+    "description": "Electronic Engineering student and software developer",
+    "profile": "Custom software developer with experience in Java, Spring Boot, Angular, React, relational databases, and REST APIs. Additional knowledge in .NET, WPF, Selenium, and Firebase.",
     "eyebrow": "Custom software developer",
-    "title": "I build digital products that turn ideas into revenue.",
-    "subtitle": "I design, develop, and guide teams to launch fast, secure, and scalable solutions.",
+    "title": "Raul Fabian Villate Torres",
+    "subtitle": "Electronic Engineering student with experience in enterprise solutions and automation.",
     "cta": {
-      "primary": "Request a quote",
+      "primary": "Contact",
       "secondary": "View projects"
     },
     "bullets": [
-      "Custom software focused on business outcomes and users.",
-      "Biweekly sprints with clear, measurable progress.",
-      "Scalable architecture ready to grow with your company."
+      "Enterprise backend with Java, Spring Boot, and JPA.",
+      "Frontend with Angular and React, version control with Git.",
+      "Experience in banking, HR Tech, and Smart Cities / GovTech."
     ],
     "highlights": {
       "specialtyLabel": "Specialty",
-      "specialtyValue": "MVPs and SaaS products",
-      "deliveryLabel": "Delivery time",
-      "deliveryValue": "4-10 weeks depending on scope"
+      "specialtyValue": "Secure enterprise applications",
+      "deliveryLabel": "Focus",
+      "deliveryValue": "Transactions, traceability, and quality."
     },
     "quote": {
-      "text": "I focus on understanding your business before writing code. The goal is a product that works and sells.",
-      "name": "Raul Villate"
+      "text": "I aim to build clear, maintainable solutions aligned with the business.",
+      "name": "Raul Fabian Villate Torres"
     },
-    "imageAlt": "Profile photo"
+    "imageAlt": "Profile photo of Raul Fabian Villate Torres"
   },
   "Services": {
-    "eyebrow": "Services",
-    "title": "Complete solutions to build and scale software.",
-    "subtitle": "From strategy to launch and continuous evolution.",
+    "eyebrow": "Professional profile",
+    "title": "Custom software for real business needs.",
+    "subtitle": "Experience across backend, frontend, databases, and enterprise reporting.",
     "cards": [
       {
-        "title": "Discovery and strategy",
-        "description": "Workshops to define goals, scope, risks, and roadmap."
+        "title": "Enterprise backend (Java/Spring)",
+        "description": "REST services with Spring Boot, JPA, Maven, and Gradle for critical apps."
       },
       {
-        "title": "MVP and prototyping",
-        "description": "Rapid design and build to validate market fit."
+        "title": "Web frontend (Angular/React)",
+        "description": "Interfaces for web platforms and ongoing maintenance."
       },
       {
-        "title": "Full stack development",
-        "description": "Frontend, backend, and resilient APIs."
+        "title": "Relational databases",
+        "description": "Oracle, PostgreSQL, and MySQL with a focus on transactions."
       },
       {
-        "title": "Integrations and automation",
-        "description": "Connect CRMs, payments, analytics, and workflows."
+        "title": "Reporting and automation",
+        "description": "JasperSoft Studio and automation with Excel/Outlook."
       },
       {
-        "title": "Audits and optimization",
-        "description": "Improve architecture, security, and UX."
+        "title": "Integrations and middleware",
+        "description": "Integration with existing systems and WebLogic deployments."
       },
       {
-        "title": "Continuous support",
-        "description": "Maintenance with ongoing improvements and metrics."
+        "title": "Complementary technologies",
+        "description": "Visual Basic, C#, .NET, Xamarin, WPF, Selenium, and Firebase."
       }
     ]
   },
   "Projects": {
     "eyebrow": "Projects",
-    "title": "Measurable results for real products.",
-    "subtitle": "Each project starts with a business problem and ends with impact.",
+    "title": "Real solutions built and documented.",
+    "subtitle": "Personal projects that showcase automation and remote execution.",
     "labels": {
-      "problem": "Problem:",
-      "solution": "Solution:",
-      "impact": "Impact:"
+      "problem": "Goal:",
+      "solution": "Implementation:",
+      "impact": "Result:"
     },
-    "buttons": ["Demo", "Case Study", "GitHub"],
     "cards": [
       {
-        "name": "B2B logistics platform",
-        "problem": "Manual quotes and 48h response times.",
-        "solution": "Automated workflow with client portal and pricing engine.",
-        "impact": "Cut response to 4h and increased conversions by 32%.",
-        "stack": ["React", "Node", "PostgreSQL"]
+        "name": "Report Generator with Outlook and Excel (.NET)",
+        "problem": "Automate report generation from Outlook to Excel with traceability.",
+        "solution": "Request client plus a remote PC service that processes a MySQL queue and runs templates/macros.",
+        "impact": "Email notifications with status and final files; logs for tracking.",
+        "stack": ["C#", ".NET", "MySQL", "Outlook", "Excel"],
+        "links": [
+          { "label": "GitHub", "href": "https://github.com/rvillate/report-generator-outlook-excel-remote" }
+        ]
       },
       {
-        "name": "Academic management SaaS",
-        "problem": "Spreadsheet processes and low traceability.",
-        "solution": "Dashboard with roles, reports, and payment automation.",
-        "impact": "Saved 120 hours/month and reduced errors by 60%.",
-        "stack": ["Next.js", "NestJS", "Stripe"]
-      },
-      {
-        "name": "Technical services marketplace",
-        "problem": "Low visibility and vendor coordination issues.",
-        "solution": "Web app with matching and real-time tracking.",
-        "impact": "Average ticket increased by 24%.",
-        "stack": ["React", "Firebase", "Tailwind"]
+        "name": "Remote task runner (WPF + MySQL)",
+        "problem": "Manage pending tasks from MySQL and execute them based on status.",
+        "solution": "Configurable WPF app that reads tasks, runs CMD commands, and shows messages.",
+        "impact": "Visible or hidden execution with basic task traceability.",
+        "stack": ["C#", ".NET", "WPF", "MySQL"],
+        "links": [
+          { "label": "GitHub", "href": "https://github.com/rvillate/EjecutaComandosRemote" }
+        ]
       }
     ]
   },
   "Process": {
-    "eyebrow": "Process",
-    "title": "A clear path forward.",
-    "subtitle": "Transparent steps so you always know what is being built.",
+    "eyebrow": "Sectors",
+    "title": "Client types I have worked with",
+    "subtitle": "Experience in critical, high-impact platforms.",
     "steps": [
       {
-        "title": "Diagnosis",
-        "description": "Interviews and analysis of business, users, and competition."
+        "title": "Enterprise banking",
+        "description": "Banking applications focused on security, transactions, and traceability."
       },
       {
-        "title": "Scope definition",
-        "description": "Prioritize features and align on a delivery roadmap."
+        "title": "HR Tech",
+        "description": "Recruitment platforms for candidate management and hiring flows."
       },
       {
-        "title": "Prototype",
-        "description": "Wireframes and UX validation before building."
-      },
-      {
-        "title": "Development",
-        "description": "Iterative build with biweekly demos."
-      },
-      {
-        "title": "Quality",
-        "description": "Testing, performance, and security before launch."
-      },
-      {
-        "title": "Evolution",
-        "description": "Monitoring, continuous improvements, and new features."
+        "title": "Smart Cities / GovTech",
+        "description": "Road infrastructure management and incident reporting systems."
       }
     ]
   },
   "Stack": {
     "eyebrow": "Stack",
-    "title": "Modern, proven technology.",
-    "subtitle": "Tools chosen for your business goals, not just trends.",
+    "title": "Tools and languages I use.",
+    "subtitle": "Work experience, additional knowledge, and ongoing learning.",
     "groups": [
       {
-        "category": "Frontend",
-        "items": ["React", "TypeScript", "Tailwind", "Next.js"]
+        "category": "Work experience",
+        "items": ["Java", "Spring Boot", "JPA", "Maven", "Gradle", "Angular", "React", "Git", "JasperSoft Studio", "Oracle", "PostgreSQL", "MySQL", "WebLogic", "REST APIs"]
       },
       {
-        "category": "Backend",
-        "items": ["Node.js", "NestJS", "PostgreSQL", "Prisma"]
+        "category": "Additional knowledge",
+        "items": ["Visual Basic", "C#", ".NET", "Xamarin", "WPF", "Selenium", "Firebase Storage", "Firebase Realtime Database"]
       },
       {
-        "category": "DevOps",
-        "items": ["Docker", "CI/CD", "Vercel", "AWS"]
-      },
-      {
-        "category": "Data",
-        "items": ["Metabase", "Segment", "Analytics", "BigQuery"]
-      }
-    ]
-  },
-  "Testimonials": {
-    "eyebrow": "Testimonials",
-    "title": "Clients who recommend the process.",
-    "subtitle": "Long-term relationships built on clarity and results.",
-    "cards": [
-      {
-        "name": "Camila R.",
-        "role": "Founder, HealthTech",
-        "quote": "We went from idea to MVP in 6 weeks. The roadmap and execution were flawless."
-      },
-      {
-        "name": "Luis M.",
-        "role": "COO, Logistics",
-        "quote": "We automated critical processes and now the team works with clear metrics."
-      },
-      {
-        "name": "Andrea P.",
-        "role": "Head of Product, EdTech",
-        "quote": "Communication was constant and every sprint delivered real value."
-      }
-    ]
-  },
-  "Pricing": {
-    "eyebrow": "Pricing",
-    "title": "Clear plans for each stage.",
-    "subtitle": "We align scope, deliverables, and timelines before starting.",
-    "button": "Schedule a call",
-    "plans": [
-      {
-        "name": "MVP",
-        "price": "From $2,500",
-        "description": "Ideal to validate an idea quickly.",
-        "features": ["Express discovery", "Functional prototype", "Delivery in 4-6 weeks"]
-      },
-      {
-        "name": "Product",
-        "price": "From $6,000",
-        "description": "Full product ready to scale.",
-        "features": ["Detailed UX/UI", "Admin panel + analytics", "Delivery in 8-12 weeks"]
-      },
-      {
-        "name": "Maintenance",
-        "price": "From $900/month",
-        "description": "Continuous evolution and support.",
-        "features": ["Monthly sprints", "Monitoring and improvements", "Priority support"]
-      }
-    ]
-  },
-  "FAQ": {
-    "eyebrow": "FAQ",
-    "title": "Quick answers to common questions.",
-    "items": [
-      {
-        "question": "What technologies do you use?",
-        "answer": "React, TypeScript, Node, Postgres, and cloud services depending on the case."
-      },
-      {
-        "question": "Can you integrate with my team?",
-        "answer": "Yes, I work as an extension of your team with daily communication."
-      },
-      {
-        "question": "How do you define scope?",
-        "answer": "We run a discovery process to prioritize the highest impact work."
-      },
-      {
-        "question": "Do you deliver source code and ownership?",
-        "answer": "Yes. The codebase and documentation stay in your repository."
-      },
-      {
-        "question": "What do you need to start?",
-        "answer": "A clear problem statement and a business owner."
-      },
-      {
-        "question": "Do you offer ongoing support?",
-        "answer": "Yes, with monthly plans to evolve and monitor."
+        "category": "Learning",
+        "items": ["Docker", "Swarm", "Kubernetes", "Containers", "Google Cloud Platform"]
       }
     ]
   },
   "Contact": {
     "eyebrow": "Contact",
-    "title": "Let us talk about your next product.",
-    "subtitle": "Share what you need and I will prepare a proposal with scope, timing, and budget.",
+    "title": "Want to talk about your project?",
+    "subtitle": "Available for custom development and enterprise software projects.",
     "buttons": [
-      { "label": "WhatsApp", "href": "#" },
-      { "label": "LinkedIn", "href": "#" }
+      { "label": "GitHub", "href": "https://github.com/rvillate" }
     ],
-    "success": "Thanks. I will reply within 24 hours.",
+    "success": "Thanks for your message. I will reply soon.",
     "form": {
       "aria": "Contact form",
       "name": "Name",
@@ -281,24 +180,19 @@
     }
   },
   "Footer": {
-    "title": "Custom software",
-    "description": "Custom software developer for teams seeking real impact.",
-    "rights": "(c) 2026 Raul Villate. All rights reserved.",
+    "title": "Raul Fabian Villate Torres",
+    "description": "Custom software developer and Electronic Engineering student.",
+    "rights": "(c) 2026 Raul Fabian Villate Torres. All rights reserved.",
     "links": [
       { "id": "hero", "label": "Home" },
-      { "id": "services", "label": "Services" },
+      { "id": "services", "label": "Profile" },
       { "id": "projects", "label": "Projects" },
-      { "id": "process", "label": "Process" },
+      { "id": "process", "label": "Sectors" },
       { "id": "stack", "label": "Stack" },
-      { "id": "testimonials", "label": "Testimonials" },
-      { "id": "pricing", "label": "Pricing" },
-      { "id": "faq", "label": "FAQ" },
       { "id": "contact", "label": "Contact" }
     ],
     "social": [
-      { "label": "LinkedIn", "href": "#" },
-      { "label": "GitHub", "href": "#" },
-      { "label": "Behance", "href": "#" }
+      { "label": "GitHub", "href": "https://github.com/rvillate" }
     ]
   }
 }
