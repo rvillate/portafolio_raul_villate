@@ -38,11 +38,25 @@
       "primary": "Contactar",
       "secondary": "Ver proyectos"
     },
-    "bullets": [
-      "Backend empresarial con Java, Spring Boot y JPA.",
-      "Frontend con Angular y React, control de versiones con Git.",
-      "Experiencia en banca, HR Tech y Smart Cities / GovTech."
+    "bullets":[
+      {
+        "title":"Backend empresarial con Java, Spring Boot y JPA.",
+        "link":""
+      },
+      {
+        "title":"Frontend con Angular y React, control de versiones con Git.",
+        "link":""
+      },
+      {
+        "title":"Experiencia en banca, HR Tech y Smart Cities / GovTech.",
+        "link":""
+      },
+      {
+        "title":"Canal de YouTube sobre C#, automatizaciones con Excel y C#, macros y electronica.",
+        "link":"https://www.youtube.com/@TuCodigoEnergetico"
+      }
     ],
+    "bulletLinkLabel": "VER",
     "highlights": {
       "specialtyLabel": "Especialidad",
       "specialtyValue": "Aplicaciones empresariales seguras",
@@ -202,7 +216,8 @@
       { "id": "contact", "label": "Contacto" }
     ],
     "social": [
-      { "label": "GitHub", "href": "https://github.com/rvillate" }
+      { "label": "GitHub", "href": "https://github.com/rvillate" },
+      { "label": "YouTube", "href": "https://www.youtube.com/@TuCodigoEnergetico", "icon": "youtube" }
     ]
   }
 }

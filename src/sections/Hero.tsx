@@ -12,11 +12,18 @@ type HeroQuote = {
   name: string
 }
 
+type HeroBullet = {
+  title: string
+  link?: string
+}
+
 export default function Hero() {
   const { t } = useTranslation()
-  const bullets = t('Hero.bullets', { returnObjects: true }) as string[]
+  const bullets = t('Hero.bullets', { returnObjects: true }) as HeroBullet[]
   const highlights = t('Hero.highlights', { returnObjects: true }) as HeroHighlights
   const quote = t('Hero.quote', { returnObjects: true }) as HeroQuote
+  const bulletLinkLabel = t('Hero.bulletLinkLabel')
+  const isExternalLink = (href: string) => href.startsWith('http')
   return (
     <section id="hero" className="scroll-mt-24 bg-white py-20 sm:py-24">
       <div className="mx-auto grid max-w-6xl gap-12 px-6 lg:grid-cols-[1.1fr_0.9fr] lg:items-center">
@@ -43,12 +50,28 @@ export default function Hero() {
             </a>
           </div>
           <ul className="space-y-2 text-sm text-slate-600">
-            {bullets.map((item) => (
-              <li key={item} className="flex items-start gap-2">
-                <span className="mt-1 inline-flex h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true" />
-                <span>{item}</span>
-              </li>
-            ))}
+            {bullets.map((item) => {
+              const link = item.link?.trim()
+              const isExternal = link ? isExternalLink(link) : false
+              return (
+                <li key={item.title} className="flex items-start gap-2">
+                  <span className="mt-1 inline-flex h-2 w-2 rounded-full bg-emerald-500" aria-hidden="true" />
+                  <span>
+                    {item.title}
+                    {link ? (
+                      <a
+                        href={link}
+                        target={isExternal ? '_blank' : undefined}
+                        rel={isExternal ? 'noreferrer' : undefined}
+                        className="ml-2 text-xs font-semibold uppercase tracking-[0.2em] bg-red-400 hover:bg-red-500 p-0.5 hover:p-1 rounded !text-white transition-all"
+                      >
+                        {bulletLinkLabel}
+                      </a>
+                    ) : null}
+                  </span>
+                </li>
+              )
+            })}
           </ul>
         </div>
         <div className="rounded-3xl border border-slate-200 bg-slate-50 p-8 shadow-sm fade-up" style={{ animationDelay: '120ms' }}>

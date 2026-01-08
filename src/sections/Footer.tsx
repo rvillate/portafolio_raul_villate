@@ -8,7 +8,23 @@ type FooterLink = {
 type SocialLink = {
   label: string
   href: string
+  icon?: 'youtube'
 }
+
+type SocialIconProps = {
+  className?: string
+}
+
+const YouTubeIcon = ({ className }: SocialIconProps) => (
+  <svg
+    aria-hidden="true"
+    className={className}
+    fill="currentColor"
+    viewBox="0 0 24 24"
+  >
+    <path d="M23.498 6.186a2.986 2.986 0 0 0-2.1-2.111C19.714 3.6 12 3.6 12 3.6s-7.714 0-9.398.475a2.986 2.986 0 0 0-2.1 2.11C0 7.873 0 12 0 12s0 4.127.502 5.814a2.986 2.986 0 0 0 2.1 2.111C4.286 20.4 12 20.4 12 20.4s7.714 0 9.398-.475a2.986 2.986 0 0 0 2.1-2.11C24 16.127 24 12 24 12s0-4.127-.502-5.814zM9.6 15.6V8.4l6.4 3.6-6.4 3.6z" />
+  </svg>
+)
 
 export default function Footer() {
   const { t } = useTranslation()
@@ -44,8 +60,11 @@ export default function Footer() {
                 href={item.href}
                 target={isExternalLink(item.href) ? '_blank' : undefined}
                 rel={isExternalLink(item.href) ? 'noreferrer' : undefined}
-                className="hover:text-white"
+                className="flex items-center gap-2 hover:text-white"
               >
+                {item.icon === 'youtube' && (
+                  <YouTubeIcon className="size-4 text-red-500" />
+                )}
                 {item.label}
               </a>
             ))}
