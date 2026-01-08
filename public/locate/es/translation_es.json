@@ -216,7 +216,7 @@
       { "id": "contact", "label": "Contacto" }
     ],
     "social": [
-      { "label": "GitHub", "href": "https://github.com/rvillate" },
+      { "label": "GitHub", "href": "https://github.com/rvillate", "icon": "github" },
       { "label": "YouTube", "href": "https://www.youtube.com/@TuCodigoEnergetico", "icon": "youtube" }
     ]
   }
