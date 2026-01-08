@@ -115,6 +115,16 @@
         "links": [
           { "label": "GitHub", "href": "https://github.com/rvillate/EjecutaComandosRemote" }
         ]
+      },
+      {
+        "name": "Landing Page (React 18 + TypeScript)",
+        "problem": "Clients with low home, local, and vehicle security",
+        "solution": "Improve the digital presence of a private security company through an attractive and functional landing page.",
+        "impact": "Increase in potential client acquisition and brand image improvement.",
+        "stack": ["React 18", "TypeScript", "Tailwind CSS"],
+        "links": [
+          { "label": "GitHub", "href": "https://github.com/rvillate/landing-page-formato-1" }
+        ]
       }
     ]
   },

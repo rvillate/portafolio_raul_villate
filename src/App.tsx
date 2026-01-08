@@ -7,17 +7,32 @@ import Process from './sections/Process'
 import Stack from './sections/Stack'
 import Contact from './sections/Contact'
 import Footer from './sections/Footer'
+import { RevealOnScroll } from './components/shared/RevealOnScroll'
 
 function App() {
   return (
     <>
       <Navbar />
       <main>
-        <Hero />
-        <Services />
-        <Projects />
-        <Process />
-        <Stack />
+        <RevealOnScroll>
+          <Hero />
+        </RevealOnScroll>
+
+        <RevealOnScroll>
+          <Services />
+        </RevealOnScroll>
+
+        <RevealOnScroll>
+          <Projects />
+        </RevealOnScroll>
+
+        <RevealOnScroll>
+          <Process />
+        </RevealOnScroll>
+
+        <RevealOnScroll>
+          <Stack />
+        </RevealOnScroll>
         <Contact />
       </main>
       <Footer />
