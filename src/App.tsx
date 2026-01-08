@@ -34,10 +34,12 @@ function App() {
           <Stack />
         </RevealOnScroll>
         
-         <RevealOnScroll>
-          <Contact />
-         </RevealOnScroll>
-        
+         {
+         //<RevealOnScroll>
+          //<Contact />
+         //</RevealOnScroll>
+         }
+
       </main>
       <Footer />
     </>

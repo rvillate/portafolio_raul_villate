@@ -1,0 +1,432 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>CV | Raul Fabian Villate Torres</title>
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=Space+Grotesk:wght@400;500;600;700&display=swap"
+    />
+    <style>
+      :root {
+        --bg: #f6f1e7;
+        --bg-2: #eef6f4;
+        --ink: #0f172a;
+        --muted: #475569;
+        --accent: #0f766e;
+        --accent-2: #f97316;
+        --card: #ffffff;
+        --line: rgba(15, 23, 42, 0.12);
+        --shadow: 0 18px 40px rgba(15, 23, 42, 0.12);
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        font-family: "Space Grotesk", "Trebuchet MS", sans-serif;
+        color: var(--ink);
+        background: radial-gradient(circle at top left, var(--bg-2), transparent 55%),
+          radial-gradient(circle at 20% 20%, rgba(249, 115, 22, 0.15), transparent 40%),
+          radial-gradient(circle at 80% 10%, rgba(15, 118, 110, 0.18), transparent 45%),
+          var(--bg);
+      }
+
+      .page {
+        max-width: 1080px;
+        margin: 0 auto;
+        padding: 48px 24px 64px;
+      }
+
+      .hero {
+        background: var(--card);
+        border-radius: 28px;
+        padding: 36px;
+        box-shadow: var(--shadow);
+        display: grid;
+        gap: 24px;
+        position: relative;
+        overflow: hidden;
+      }
+
+      .hero::after {
+        content: "";
+        position: absolute;
+        inset: -50% 50% auto auto;
+        width: 360px;
+        height: 360px;
+        background: radial-gradient(circle, rgba(15, 118, 110, 0.18), transparent 70%);
+        opacity: 0.8;
+        transform: rotate(15deg);
+      }
+
+      .hero h1 {
+        font-family: "Fraunces", "Times New Roman", serif;
+        font-size: clamp(2.2rem, 3vw, 3.4rem);
+        margin: 0;
+        letter-spacing: -0.02em;
+      }
+
+      .hero .role {
+        font-size: 1.1rem;
+        color: var(--accent);
+        font-weight: 600;
+        letter-spacing: 0.01em;
+      }
+
+      .contact-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 12px;
+        margin-top: 10px;
+      }
+
+      .pill {
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 6px 14px;
+        font-size: 0.92rem;
+        color: var(--muted);
+        background: rgba(255, 255, 255, 0.7);
+      }
+
+      .grid {
+        margin-top: 32px;
+        display: grid;
+        grid-template-columns: minmax(0, 1fr);
+        gap: 24px;
+      }
+
+      @media (min-width: 900px) {
+        .grid {
+          grid-template-columns: 0.95fr 1.15fr;
+        }
+      }
+
+      section {
+        background: var(--card);
+        border-radius: 24px;
+        padding: 28px;
+        box-shadow: 0 10px 24px rgba(15, 23, 42, 0.08);
+      }
+
+      h2 {
+        font-size: 1.2rem;
+        margin: 0 0 16px;
+        text-transform: uppercase;
+        letter-spacing: 0.18em;
+        color: var(--muted);
+      }
+
+      p {
+        margin: 0 0 12px;
+        color: var(--muted);
+        line-height: 1.6;
+      }
+
+      .chips {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+
+      .chip {
+        padding: 6px 12px;
+        border-radius: 14px;
+        background: rgba(15, 118, 110, 0.12);
+        color: #0b3d3a;
+        font-size: 0.88rem;
+        font-weight: 600;
+      }
+
+      .chip.alt {
+        background: rgba(249, 115, 22, 0.16);
+        color: #7a2e00;
+      }
+
+      .timeline {
+        display: grid;
+        gap: 18px;
+        position: relative;
+        padding-left: 20px;
+      }
+
+      .timeline::before {
+        content: "";
+        position: absolute;
+        left: 6px;
+        top: 6px;
+        bottom: 6px;
+        width: 2px;
+        background: var(--line);
+      }
+
+      .timeline-item {
+        position: relative;
+        padding-left: 16px;
+      }
+
+      .timeline-item::before {
+        content: "";
+        position: absolute;
+        left: -4px;
+        top: 6px;
+        width: 12px;
+        height: 12px;
+        border-radius: 999px;
+        background: var(--accent);
+      }
+
+      .timeline-item h3 {
+        margin: 0 0 6px;
+        font-size: 1.05rem;
+      }
+
+      .timeline-item span {
+        display: block;
+        font-size: 0.9rem;
+        color: var(--accent-2);
+        margin-bottom: 6px;
+      }
+
+      ul {
+        margin: 0;
+        padding-left: 18px;
+        color: var(--muted);
+      }
+
+      ul li {
+        margin-bottom: 6px;
+        line-height: 1.5;
+      }
+
+      .project-grid {
+        display: grid;
+        gap: 16px;
+      }
+
+      .project-card {
+        border: 1px solid var(--line);
+        border-radius: 18px;
+        padding: 16px;
+        background: #fbfbfb;
+      }
+
+      .project-card h4 {
+        margin: 0 0 8px;
+        font-size: 1rem;
+      }
+
+      .project-card a {
+        color: var(--accent);
+        font-weight: 600;
+        text-decoration: none;
+      }
+
+      .project-card a:hover {
+        text-decoration: underline;
+      }
+
+      .meta-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 14px;
+        font-size: 0.9rem;
+        color: var(--muted);
+      }
+
+      .fade-up {
+        opacity: 0;
+        transform: translateY(16px);
+        animation: fadeUp 700ms ease forwards;
+      }
+
+      .delay-1 {
+        animation-delay: 120ms;
+      }
+
+      .delay-2 {
+        animation-delay: 240ms;
+      }
+
+      .delay-3 {
+        animation-delay: 360ms;
+      }
+
+      @keyframes fadeUp {
+        to {
+          opacity: 1;
+          transform: translateY(0);
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        .fade-up {
+          animation: none;
+          opacity: 1;
+          transform: none;
+        }
+      }
+
+      @media print {
+        body {
+          background: white;
+        }
+
+        .hero,
+        section {
+          box-shadow: none;
+        }
+
+        .hero::after {
+          display: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="page">
+      <section class="hero fade-up">
+        <div>
+          <h1>Raul Fabian Villate Torres</h1>
+          <div class="role">Desarrollador Backend (Java/Spring) | React | .NET</div>
+          <div class="contact-row">
+            <span class="pill">Ciudad, Pais</span>
+            <span class="pill">+57 XXX XXX XXXX</span>
+            <span class="pill">correo@dominio.com</span>
+            <span class="pill">github.com/rvillate</span>
+            <span class="pill">youtube.com/@TuCodigoEnergetico</span>
+          </div>
+        </div>
+        <div>
+          <h2>Perfil</h2>
+          <p>
+            Desarrollador backend con experiencia en soluciones empresariales. Especializado
+            en Java/Spring Boot, JPA, Hibernate, Maven y Gradle. He integrado bases de datos
+            relacionales y automatizaciones con C# y VBA, buscando arquitecturas robustas,
+            trazabilidad y alta calidad en cada entrega.
+          </p>
+          <div class="meta-row">
+            <span>Disponibilidad: Tiempo completo</span>
+            <span>Enfoque: Backend y automatizacion</span>
+          </div>
+        </div>
+      </section>
+
+      <div class="grid">
+        <section class="fade-up delay-1">
+          <h2>Habilidades clave</h2>
+          <div class="chips">
+            <span class="chip">Java</span>
+            <span class="chip">Spring Boot</span>
+            <span class="chip">JPA / Hibernate</span>
+            <span class="chip">REST APIs</span>
+            <span class="chip">Maven / Gradle</span>
+            <span class="chip">React</span>
+            <span class="chip">Angular</span>
+            <span class="chip">SQL</span>
+            <span class="chip">Oracle</span>
+            <span class="chip">PostgreSQL</span>
+            <span class="chip">MySQL</span>
+            <span class="chip alt">C# / .NET</span>
+            <span class="chip alt">Visual Basic / VBA</span>
+            <span class="chip alt">RPA</span>
+            <span class="chip alt">Git / GitLab</span>
+          </div>
+        </section>
+
+        <section class="fade-up delay-2">
+          <h2>Experiencia</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h3>Desarrollador de Software · Softtek Renovation Ltda</h3>
+              <span>Nov 2022 – Actual</span>
+              <ul>
+                <li>Diseño de aplicacion web desde cero con Gradle y React.</li>
+                <li>Implementacion de WebServices y APIs REST.</li>
+                <li>Manejo de datos con PostgreSQL, Oracle y MySQL.</li>
+                <li>Reporteria con JasperSoft Studio (intermedio).</li>
+              </ul>
+            </div>
+            <div class="timeline-item">
+              <h3>Incident Manager RPA · Softtek Renovation Ltda</h3>
+              <span>Jun 2021 – Nov 2022</span>
+              <ul>
+                <li>Coordinacion de equipo (8 personas) y control de tareas.</li>
+                <li>Reportes automatizados con Visual Basic y C#/.NET.</li>
+                <li>Resolucion de incidentes en Automation Anywhere 360.</li>
+              </ul>
+            </div>
+            <div class="timeline-item">
+              <h3>Mesa de Ayuda RPA y SAP · Softtek Renovation Ltda</h3>
+              <span>Ago 2020 – Jun 2021</span>
+              <ul>
+                <li>Soporte a clientes de Chile, Peru, Ecuador y Colombia.</li>
+                <li>Gestor de incidentes SAP y monitoreo de bots RPA.</li>
+              </ul>
+            </div>
+            <div class="timeline-item">
+              <h3>Mesa de Ayuda Tiendas D1 · Softtek Renovation Ltda</h3>
+              <span>Oct 2019 – Ago 2020</span>
+              <ul>
+                <li>Soporte POS con SUSE Linux y servidores Linux.</li>
+                <li>Instalacion de perifericos por linea de comandos.</li>
+              </ul>
+            </div>
+          </div>
+        </section>
+
+        <section class="fade-up delay-2">
+          <h2>Proyectos</h2>
+          <div class="project-grid">
+            <div class="project-card">
+              <h4>Report Generator con Outlook y Excel (.NET)</h4>
+              <p>Automatizacion de informes con colas MySQL y trazabilidad.</p>
+              <a href="https://github.com/rvillate/report-generator-outlook-excel-remote" target="_blank" rel="noreferrer">Ver repositorio</a>
+            </div>
+            <div class="project-card">
+              <h4>Ejecutor de tareas remotas (WPF + MySQL)</h4>
+              <p>App configurable para ejecutar comandos y registrar estado.</p>
+              <a href="https://github.com/rvillate/EjecutaComandosRemote" target="_blank" rel="noreferrer">Ver repositorio</a>
+            </div>
+            <div class="project-card">
+              <h4>Canal YouTube: Tu Codigo Energetico</h4>
+              <p>Contenido tecnico sobre C#, Excel/VBA y electronica.</p>
+              <a href="https://www.youtube.com/@TuCodigoEnergetico" target="_blank" rel="noreferrer">Ver canal</a>
+            </div>
+          </div>
+        </section>
+
+        <section class="fade-up delay-3">
+          <h2>Formacion</h2>
+          <div class="timeline">
+            <div class="timeline-item">
+              <h3>Ingenieria Electronica (7 semestre, en curso)</h3>
+              <span>Universidad Nacional Abierta y a Distancia</span>
+            </div>
+            <div class="timeline-item">
+              <h3>Tecnico en Sistemas</h3>
+              <span>SENA · 2016</span>
+            </div>
+          </div>
+        </section>
+
+        <section class="fade-up delay-3">
+          <h2>Idiomas</h2>
+          <p>Espanol: Nativo</p>
+          <p>Ingles: En curso</p>
+          <h2 style="margin-top: 22px;">Intereses</h2>
+          <p>
+            Tecnologia, programacion, electronica, RPA, robotica, crecimiento profesional,
+            emprendimiento.
+          </p>
+          <h2 style="margin-top: 22px;">Referencias</h2>
+          <p>Disponibles a solicitud.</p>
+        </section>
+      </div>
+    </main>
+  </body>
+</html>

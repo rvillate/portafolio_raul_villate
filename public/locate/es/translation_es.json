@@ -23,8 +23,7 @@
       { "id": "services", "label": "Perfil" },
       { "id": "projects", "label": "Proyectos" },
       { "id": "process", "label": "Sectores" },
-      { "id": "stack", "label": "Tecnologias" },
-      { "id": "contact", "label": "Contacto" }
+      { "id": "stack", "label": "Tecnologias" }
     ]
   },
   "Hero": {
@@ -212,8 +211,7 @@
       { "id": "services", "label": "Perfil" },
       { "id": "projects", "label": "Proyectos" },
       { "id": "process", "label": "Sectores" },
-      { "id": "stack", "label": "Tecnologias" },
-      { "id": "contact", "label": "Contacto" }
+      { "id": "stack", "label": "Tecnologias" }
     ],
     "social": [
       { "label": "GitHub", "href": "https://github.com/rvillate", "icon": "github" },

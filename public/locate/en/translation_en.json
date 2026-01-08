@@ -23,8 +23,7 @@
       { "id": "services", "label": "Profile" },
       { "id": "projects", "label": "Projects" },
       { "id": "process", "label": "Sectors" },
-      { "id": "stack", "label": "Stack" },
-      { "id": "contact", "label": "Contact" }
+      { "id": "stack", "label": "Stack" }
     ]
   },
   "Hero": {
@@ -212,8 +211,7 @@
       { "id": "services", "label": "Profile" },
       { "id": "projects", "label": "Projects" },
       { "id": "process", "label": "Sectors" },
-      { "id": "stack", "label": "Stack" },
-      { "id": "contact", "label": "Contact" }
+      { "id": "stack", "label": "Stack" }
     ],
     "social": [
       { "label": "GitHub", "href": "https://github.com/rvillate", "icon": "github" },
