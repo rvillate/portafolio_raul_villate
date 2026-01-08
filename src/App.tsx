@@ -5,7 +5,7 @@ import Services from './sections/Services'
 import Projects from './sections/Projects'
 import Process from './sections/Process'
 import Stack from './sections/Stack'
-import Contact from './sections/Contact'
+//import Contact from './sections/Contact'
 import Footer from './sections/Footer'
 import { RevealOnScroll } from './components/shared/RevealOnScroll'
 
