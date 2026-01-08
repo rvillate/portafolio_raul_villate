@@ -33,7 +33,11 @@ function App() {
         <RevealOnScroll>
           <Stack />
         </RevealOnScroll>
-        <Contact />
+        
+         <RevealOnScroll>
+          <Contact />
+         </RevealOnScroll>
+        
       </main>
       <Footer />
     </>
